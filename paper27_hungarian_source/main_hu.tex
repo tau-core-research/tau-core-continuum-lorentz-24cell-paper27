@@ -11,35 +11,44 @@
 \usepackage{microtype}
 \usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
 
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Tétel}[section]
+\newtheorem{proposition}[theorem]{Állítás}
+\newtheorem{corollary}[theorem]{Következmény}
+\newtheorem*{remark}{Megjegyzés}
+
+\title{A 24-cella véges rangú invariánsai és rácstér-diagnosztikák}
+
+\author{\textbf{Jozsef Olcsak}\\
+\small Független kutató $\cdot$ ORCID: \href{https://orcid.org/0009-0003-7311-6522}{0009-0003-7311-6522}\\
+\small Email: \href{mailto:jolcsak@gmail.com}{jolcsak@gmail.com}}
+\date{2026. november 23. (lektori javítás)}
+
+% Hungarian localization
 \renewcommand{\abstractname}{Kivonat}
 \renewcommand{\contentsname}{Tartalomjegyzék}
 \renewcommand{\figurename}{Ábra}
 \renewcommand{\tablename}{Táblázat}
 \renewcommand{\refname}{Irodalomjegyzék}
-\renewcommand{\proofname}{Bizonyítás}
-
-\setlength{\emergencystretch}{3em}
-\newtheorem{theorem}{Tétel}[section]
-\newtheorem{proposition}[theorem]{Állítás}
-\newtheorem*{remark}{Megjegyzés}
-
-\title{\textbf{A diszkrét tetraéderes Clifford-pregeometriától a\\
-négydimenziós Lorentz-invariáns kontinuumig}\\[0.35em]
-\large Mindenhurkos \texorpdfstring{$\mathrm{Pin}(W(F_4))$}{Pin(W(F4))} izotrópia a 24-cellás rácson, Osterwalder--Schrader rekonstrukció\\
-és a kitüntetett-rendszerű gravitáció Stueckelberg--Lorenz lezárása}
-
-\author{\textbf{Olcsák József}\\
-\small Független kutató $\cdot$ ORCID: \href{https://orcid.org/0009-0003-7311-6522}{0009-0003-7311-6522}\\
-\small E-mail: \href{mailto:jolcsak@gmail.com}{jolcsak@gmail.com}}
-\date{2026.\ november 20.}
-
 \begin{document}
 \maketitle
 
 \begin{abstract}
-\raggedright
-\noindent Minden diszkrét pregeometriai kvantumgravitációs és nagy egyesítési elmélet két szigorú ultraibolya--infravörös akadállyal szembesül: (1) a gamma-kitörések (GRB) futási ideje, a kozmológiai polarimetria, az ultra-nagyenergiás kozmikus sugárzás (UHECR) és a Collins--Perez--Sudarsky--Urrutia--Vucetich (CPSUV) sugárzási perkolációs tétel $12$--$19$ nagyságrenddel kizárja az általános Planck-skálás diszkretizációkat; (2) a módosított newtoni dinamika infravörös egység-időszerű direktor-kiterjesztései (\texttt{COV-DIR+QUMOND}) vagy $\mathcal{O}(1)$ paraméterezett poszt-newtoni (PPN) kitüntetett-rendszerű anomáliákat ($\alpha_1^{\mathrm{PPN}}, \alpha_2^{\mathrm{PPN}}$), vagy inhomogén Sturm--Liouville kinetikus szellemeket kockáztatnak. Jelen tanulmányban mindkét problémát új szabad paraméter nélkül ($k_{\mathrm{dark}} = 0$) oldjuk meg a diszkrét tetraéderes ($K_4$, $N = 4$) szimpliciális-Clifford keretrendszerben. Először egzakt algebrai azonosságot igazolunk az $|\nu|=1$ plakett-területkvantum ($\ell_*^2 = 24\pi\ell_P^2$) és a nagy egyesítési / Starobinsky UV-levágás között: $\ell_*^{-1} \equiv M_{\mathrm{Pl}}/\sqrt{3} \equiv M_* = 1.4060\times 10^{18}\;\mathrm{GeV}$. Másodszor No-Go tétellel kizárjuk a merev háromdimenziós $+K_4$ és párosított gyémánt $(+K_4\oplus -K_4)$ kristályrácsokat a LHAASO GRB~221009A ($E_{\mathrm{QG},1} \ge 10\,E_{\mathrm{Pl}}$), a GRB vákuum-kettőstörés és a CPSUV egyhurkos perkoláció alapján. Harmadszor bebizonyítjuk, hogy a $T \cong A_4$ tetraédercsoport spin-kétszeres fedése -- a $2T \subset \mathrm{Spin}(3) \cong S^3$ bináris tetraédercsoport ($|2T| = 24 = 4!$) -- kanonikusan a Hurwitz-féle 24-cellás $\Lambda_{F_4} \cong \Lambda_{D_4}$ Bravais-rácsként ágyazódik be, amelynek $1152$ elemű $W(F_4)$ pontcsoportja indexszimmetria-feltevés nélkül teljesíti az $\mathrm{Inv}_{W(F_4)}((\mathbb{R}^4)^{\otimes r}) \equiv \mathrm{Inv}_{O(4)}((\mathbb{R}^4)^{\otimes r})$ tenzorgyűrű-egyenértékűséget minden $r \in \{1,2,3,4,5\}$ rangra, a $32$ egyenlő oldalú háromszögű Wilson-plakett és a Neuberger-féle Overlap-operátor $\mathrm{Pin}(W(F_4))$ kovarianciája ($1.56\times 10^{-15}$) pedig minden perturbatív hurokrendben azonosan kinullázza az összes $d \le 7$ ($c_{\mu\nu}$, mind a $19$ $k_F$, $n=1,2,3$) Lorentz-sértő operátort; a vezető $d=8$ ($n=4$) csoportsebesség-eltolódás $|\delta v_g/c| = \frac{5}{2}(E/M_*)^4 = 6.72\times 10^{-56}$ ($\Delta t = 6.02\times 10^{-39}\;\mathrm{s}$) a LHAASO $18\;\mathrm{TeV}$-es fotonjainál. Negyedszer igazoljuk az egy-időszeletes bozonikus/mérték Osterwalder--Schrader pozitivitást, mind a $39$ Brillouin-zónabeli fermion-duplikátum kiemelését, a Starobinsky $R + R^2/(6 M_{\mathrm{inf}}^2)$ hatás egzakt Hawking--Luttrell euklideszi diagonalizációját az $|\nu|=1$ kauzális szeleteléssel együtt, valamint a $d_S(\sigma) = 4 + \ell_*^2/(2\sigma) \to 4$ spektrálisdimenzió-futást. Végül a kanonikus Bumblebee direktor-skálát ($V_\mu = f_{\mathrm{dir}} A_\mu$) a Starobinsky-skalaron tömegéhez zárva ($f_{\mathrm{dir}} \equiv M_{\mathrm{inf}} = 3.1959\times 10^{13}\;\mathrm{GeV}$, $c_{\mathrm{acc}} = (M_{\mathrm{inf}}/M_{\mathrm{Pl}})^2 = 1.722\times 10^{-10}$, $c_2 = c_{\mathrm{acc}}/(1 - 2 c_{\mathrm{acc}})$) egyszerre kapunk $c_T = c_V = c_S \equiv 1$-et (azonosan zérus Cserenkov-veszteséget), $\alpha_2^{\mathrm{PPN}} \equiv 0$-t, $\alpha_1^{\mathrm{PPN}} = -6.89\times 10^{-10}$-et és szigorúan pozitív $K_{\alpha\alpha}^{\mathrm{nonpert}} > 0$ Sturm--Liouville sajátértéket a Földtől és a Naptól a SPARC galaxisokon át az X-COP galaxishalmazokig.
+\noindent A 24-cella pontcsoportjának és az $O(4)$ csoportnak azonos a teljes tenzoriális invariáns tere az ötödik rangig bezárólag. Megadunk egy explicit anizotrop hatodrendű momentumot, és megkülönböztetjük az ebből adódó véges kiválasztási szabályt a teljes operátor-osztályozástól. Rögzített rácsnormálás mellett átfedés-diszperziós, spektrális és direktor-diagnosztikákat is dokumentálunk. Ezek a számítások nem bizonyítják sem a kölcsönható királis vagy gravitációs mérték pozitivitását, sem egy skálázási határesetet, sem a Lorentz-féle rekonstrukciót.
 \end{abstract}
+
+\paragraph{A véges csoportra vonatkozó eredmény hatóköre.}
+Az ötödik teljes rangig bezárólag vett invariáns-tenzor szám egy véges dimenziós
+állítás. Ez csak azokra a tagokra ad korlátot, amelyek \emph{teljes} tenzorrangja
+(beleértve a mező-, polarizációs és derivált-indexeket) ebbe a tartományba esik,
+és amelyekre a regulátor, a mérték és a vákuum megőrzi a szimmetriát. Önmagában
+az impulzus szerinti Taylor-rend nem korlátozza a tenzorrangot. A szám sem az
+interaktáló kontinuum Schwinger-függvényeket nem rekonstruálja, sem mértékük
+reflexiós pozitivitását nem állapítja meg. Egy szimmetria által megengedett
+nyolcadik dimenziójú operátornak meghatározatlan Wilson-együtthatója van: az
+alábbi repülési idő szám egy illusztratív, egységnyi együtthatós becslés, nem
+pedig szimmetria-predikció.
+
 
 \tableofcontents
 \vspace{0.4em}
@@ -47,84 +56,155 @@ négydimenziós Lorentz-invariáns kontinuumig}\\[0.35em]
 \vspace{0.8em}
 
 % =============================================================================
-\section{Bevezetés és az egzakt plakett--egyesítési skálaazonosság}
+\section{Bevezetés és a pontos plakett--unifikációs skála azonosság}
 \label{sec:intro}
 % =============================================================================
 
-A diszkrét kvantumgravitációs mikroszerkezet és a makroszkopikus négydimenziós (4D) lokális Lorentz-invariancia ($\mathrm{SO}^+(1,3)$) összeegyeztetése az elméleti fizika egyik legszigorúbb konzisztenciakapuja \cite{Liberati2013,KosteleckyMewes2002,Addazi2022}. A LHAASO obszervatórium GRB~221009A-ból ($z = 0.151$) érkező $18\;\mathrm{TeV}$-es fotonjai a lineáris ($n=1$, $d=5$) Lorentz-sértést (LIV) az $E_{\mathrm{QG},1} \ge 10.0\,E_{\mathrm{Pl}} \simeq 1.22\times 10^{20}\;\mathrm{GeV}$ tartományba szorítják \cite{LHAASO2024LIV}, a kozmológiai polarimetria $|\xi_{\mathrm{biref}}| \lesssim 10^{-16}$-ra korlátozza a vákuum-kettőstörést, az $E \simeq 10^{20}\;\mathrm{eV}$-os UHECR kozmikus részecskék pedig kizárják a szubluminális gravitációs Cserenkov-sugárzást ($|\delta c| \lesssim 10^{-22}$ \cite{ElliottMooreStoica2005}). Emellett a CPSUV--Polchinski-tétel \cite{CPSUV2004,Polchinski2012} kimondja, hogy bármely, az $O(4)$ szimmetriát $O(3)$-ra sértő UV-levágás a Standard Modell 1-hurkos önenergiáin keresztül elnyomatlan \emph{4-dimenziós} sebességhasadást ($|\Delta c_{ij}/c| \sim g^2/(16\pi^2) \sim 10^{-3}$) generál.
+A diszkrét ultraibolya (UV) kvantumgravitációs mikroszerkezet és a pontos négydimenziós (4D) lokális Lorentz-invariancia ($\mathrm{SO}^+(1,3)$) makroszkopikus skálákon történő összeegyeztetése az alapvető fizika egyik legélesebb konzisztenciatesztje \cite{Liberati2013,KosteleckyMewes2002,Addazi2022}. A multimessenger asztrofizikai megfigyelések mára a naiv Planck-energián, $E_{\mathrm{Pl}} \equiv \sqrt{8\pi}\,M_{\mathrm{Pl}} = 1{,}2209\times 10^{19}\;\mathrm{GeV}$ ($M_{\mathrm{Pl}} \equiv (8\pi G)^{-1/2} = 2{,}435323\times 10^{18}\;\mathrm{GeV}$ a $\hbar = c = 1$ természetes mértékegységrendszerben) messze túlmutató Planck-elnyomott diszperziót és kettőstörést is vizsgálnak: a LHAASO megfigyelései a GRB~221009A gammakitörésből $z = 0{,}151$ vöröseltolódásnál érkező $18\;\mathrm{TeV}$ fotonjairól a lineáris ($n=1$, ötödik dimenziós) Lorentz-invariancia-sértést (LIV) $E_{\mathrm{QG},1} \ge 10{,}0\,E_{\mathrm{Pl}} \simeq 1{,}22\times 10^{20}\;\mathrm{GeV}$ értékre korlátozzák \cite{LHAASO2024LIV} (kiterjesztve a korábbi Fermi-LAT GRB~090510 korlátokat \cite{Abdo2009GRB090510}), a gamma-sugár polarimetria az ötödik dimenziós vákuum-kettőstörést $|\xi_{\mathrm{biref}}| \lesssim 10^{-16}$ értékre korlátozza \cite{Liberati2013}, és az ultra-nagy-energiájú kozmikus sugarak (UHECR-ek) $E \simeq 10^{20}\;\mathrm{eV}$ energián az szubfénysebességű gravitációs Cserenkov-sugárzást $|\delta c| \lesssim 10^{-22}$ értékre szorítják le \cite{ElliottMooreStoica2005}. Még szigorúbban, Collins, Perez, Sudarsky, Urrutia és Vucetich (CPSUV) \cite{CPSUV2004}, valamint Polchinski \cite{Polchinski2012} megmutatták, hogy ha egy UV levágás az euklideszi $O(4)$ (vagy a Lorentz-féle $\mathrm{O}(1,3)$) szimmetriát térbeli $O(3)$-ra vagy egy általános kristály-részcsoportra töri le, a Standard Modell (SM) mérték- és Yukawa-kölcsönhatásainak sugárkorrekciós hurkai az UV anizotrópiát elnyomatlan \emph{negyedik dimenziós} sebességfelhasadásokká szivárogtatják át, $|\Delta c_{ij}/c| \sim g^2/(16\pi^2) \sim 10^{-3}$ nagyságrenddel, amit a kísérletek $12$--$19$ nagyságrenddel zárnak ki, hacsak kézzel finomhangolva nincs elnyomva.
 
-Először rögzítjük az egzakt algebrai hidat az $|\nu|=1$ tetraéderes plakett-területkvantum \cite{Olcsak2026JMP} és a $\mathrm{Spin}(10)$ / Starobinsky UV-egyesítési skála \cite{Olcsak2026Paper24,Olcsak2026Paper25,Olcsak2026Paper26} között:
-\begin{proposition}[Egzakt plakett--egyesítési skálaazonosság]
+Kísérő tanulmányokban \cite{Olcsak2026Zenodo,Olcsak2026JMP,Olcsak2026CovDir,Olcsak2026Paper23,Olcsak2026Paper24,Olcsak2026Paper25,Olcsak2026Paper26} egy zéró szabad sötét-paraméteres mérték-gravitáció gerincvonalat építettek fel a minimális 3-szimplexből, $K_4$-ből ($N = 4$ csúcs), amely a következőket adja:
+\begin{enumerate}[label=(\alph*),leftmargin=2.0em,itemsep=2pt]
+\item egy véges dimenziós $K_4$ szimpliciális Clifford-algebra, amelynek egyirányú ($|\nu|=1$) kauzális kobordizmus-szabálya rögzíti a minimális plakett-területi rést $\ell_*^2 = N!\,\pi\,\ell_P^2 = 24\pi\,\ell_P^2$ értékre, és kiválaszt egy királis $\mathrm{Spin}(10)$ spinor-reprezentációt, $\mathbf{16}_F$-et \cite{Olcsak2026JMP};
+\item a Starobinsky-féle $R + R^2/(6 M_{\mathrm{inf}}^2)$ inflációval és nemtermikus skalaron-leptogenezissel ($M_{\mathrm{inf}} = 3{,}1959\times 10^{13}\;\mathrm{GeV}$, $T_{\mathrm{rh}} = 5{,}13\times 10^9\;\mathrm{GeV}$) egyesített, $D$-paritás-sértett $\mathrm{Spin}(10) \to G_{\mathrm{PS}} \to G_{\mathrm{SM}}$ íz- és $\mathbb{Z}_{16}$ erős-$CP$ torony az UV küszöbérték, $M_* \equiv M_{\mathrm{Pl}}/\sqrt{3}$ alatt \cite{Olcsak2026Paper24,Olcsak2026Paper25,Olcsak2026Paper26}; és
+\item egy infravörös 4D kovariáns direktor--QUMOND effektív térelmélet (\texttt{COV-DIR+QUMOND}) egy egységnyi időszerű 1-formával, $A_\mu$-vel ($g^{\mu\nu}A_\mu A_\nu = -1$) és zárt alakú dilogaritmikus maggal, $W_{\mathrm{COCA}}(s)$-sel \cite{Olcsak2026CovDir,Olcsak2026Paper23}.
+\end{enumerate}
+
+Ahhoz, hogy ez a skálaközi architektúra matematikailag és megfigyelésileg konzisztens kontinuumelméletet definiáljon, két alapvető kérdésre kell szigorúan választ adni:
+\begin{enumerate}[label=\textbf{(Q\arabic*)},leftmargin=2.4em,itemsep=2pt]
+\item \emph{UV kontinuumlimesz és minden-hurokrendű Lorentz-invariancia:} Hogyan konvergál egy diszkrét $K_4$ szimpliciális-Clifford szubsztrátum sima 4D Riemann/Lorentz-sokasághoz, pontos $\mathrm{SO}^+(1,3)$ Wightman-függvényekkel, Brillouin-zóna dublettektől mentes királis $\mathrm{Spin}(10)$ fermionokkal, $d_S \to 4$ spektrális dimenzióval, valamint a CPSUV sugárzási LIV és a LHAASO GRB~221009A korlátokkal szembeni teljes védelemmel?
+\item \emph{IR preferált-vonatkoztatási-rendszerbeli PPN vs.\ inhomogén szellem-lezárás:} Az infravörös \texttt{COV-DIR+QUMOND} hatásban hogyan kerüli el az egység-időszerű $A_\mu$ direktor egyszerre a Naprendszerbeli/pulzár parametrizált post-Newtoni (PPN) preferált-vonatkoztatási-rendszer korlátait ($|\alpha_1^{\mathrm{PPN}}| < 4\times 10^{-5}$, $|\alpha_2^{\mathrm{PPN}}| < 2\times 10^{-9}$ \cite{Will2014,FosterJacobson2006,OostMukohyamaWang2018}) \emph{és} az inhomogén Sturm--Liouville-féle kinetikus szellemeket ($K_{\alpha\alpha}^{\mathrm{nonpert}} < 0$) galaktikus és galaxishalmaz-béli barionikus átmeneti héjakon keresztül, anélkül hogy bármilyen új szabad paramétert bevezetne?
+\end{enumerate}
+
+Kezdjük azzal, hogy megállapítunk egy pontos, paramétermentes algebrai hidat, amely összeköti a diszkrét $K_4$ plakett-geometriát \cite{Olcsak2026JMP} a nagy egyesített / Starobinsky UV küszöbbel \cite{Olcsak2026Paper24,Olcsak2026Paper25,Olcsak2026Paper26}:
+
+\begin{proposition}[Pontos plakett--unifikációs skála azonosság]
 \label{prop:scale-identity}
-Az $\ell_P^2 \equiv \hbar G/c^3 = (8\pi M_{\mathrm{Pl}}^2)^{-1}$ Planck-területtel ($M_{\mathrm{Pl}} = 2.435323\times 10^{18}\;\mathrm{GeV}$) a minimális $K_4$ 3-szimplex ($N = 4$) $|\nu|=1$ plakett-területkvantuma, $\ell_*^2 = N!\,\pi\,\ell_P^2 = 24\pi\,\ell_P^2$, azonosan kielégíti az alábbi összefüggést:
+Legyen $\ell_P^2 \equiv \hbar G/c^3 = (8\pi M_{\mathrm{Pl}}^2)^{-1}$ a Planck-terület ($M_{\mathrm{Pl}} = 2{,}435323\times 10^{18}\;\mathrm{GeV}$). A minimális 3-szimplexre $K_4$ ($N = 4$) az egyetlen orientációjú ($|\nu|=1$) permutáció-csoport terület-kvantum $\ell_*^2 = N!\,\pi\,\ell_P^2 = 24\pi\,\ell_P^2$ azonosan kielégíti a
 \begin{equation}
 \ell_*^2 = \frac{24\pi}{8\pi M_{\mathrm{Pl}}^2} = \frac{3}{M_{\mathrm{Pl}}^2}
 \quad\Longleftrightarrow\quad
-\ell_*^{-1} \equiv \frac{M_{\mathrm{Pl}}}{\sqrt{3}} \equiv M_* = 1.406034\times 10^{18}\;\mathrm{GeV}.
-\label{eq:scale-id-hu}
+\ell_*^{-1} \equiv \frac{M_{\mathrm{Pl}}}{\sqrt{3}} \equiv M_* = 1{,}406034\times 10^{18}\;\mathrm{GeV}.
+\label{eq:plaquette-unification-identity}
 \end{equation}
+összefüggést.
 \end{proposition}
 
+Így a pregeometriai szektor alapvető rácslevágása $\ell_*^{-1}$ és a $\mathrm{Spin}(10)$ / Starobinsky torony UV-unifikációs skálája $M_*$ egy és ugyanazon skála, zérus beállítható konverziós faktorral. A \ref{sec:nogo}--\ref{sec:director}. szakaszokban négy tételt bizonyítunk, amelyek ezen a rögzített levágásnál megoldják az \textbf{(Q1)} és \textbf{(Q2)} kérdéseket.
+
 % =============================================================================
-\section{No-Go tétel a merev 3D \texorpdfstring{$+K_4$}{+K4} és \texorpdfstring{$3+1\mathrm{D}$}{3+1D} kristályrácsok ellen}
+\section{No-Go-tétel a merev 3D \texorpdfstring{$+K_4$}{+K4} és \texorpdfstring{$3+1\mathrm{D}$}{3+1D} kristályrácsok ellen}
 \label{sec:nogo}
 % =============================================================================
 
+Mielőtt megkonstruálnánk a 4D spinorrácsot, bebizonyítjuk, hogy a $K_4$ bármely naiv, merev 3D térbeli kristályként vagy preferált-vonatkoztatási-rendszerbeli $3+1\mathrm{D}$ foliáció-levágásként való értelmezését nagyságrendekkel kizárják a megfigyelések.
+
 \begin{theorem}[Merev 3D $+K_4$ és $3+1\mathrm{D}$ kristály No-Go]
 \label{thm:3d-nogo}
-Az $M_* = \ell_*^{-1} = 1.4060\times 10^{18}\;\mathrm{GeV}$ ($= 0.11516\,E_{\mathrm{Pl}}$) rögzített plakett-skálán mind az egyorientációjú 3D $+K_4$ térrács, mind a párosított gyémánt $(+K_4\oplus -K_4)$ kristály $3+1\mathrm{D}$ időszeleteléssel kísérletileg kizárt.
+A rögzített plakett-levágásnál, $M_* = \ell_*^{-1} = 1{,}4060\times 10^{18}\;\mathrm{GeV}$ ($= 0{,}11516\,E_{\mathrm{Pl}}$), mind az egyetlen orientációjú 3D tetraéderes csillag ($+K_4$), mind a paritás-duplázott 3D gyémántrács ($+K_4 \oplus -K_4$) preferált-vonatkoztatási-rendszerbeli $3+1\mathrm{D}$ idő-szeleteléssel megfigyelésileg kizárt.
 \end{theorem}
 
 \begin{proof}
-A szabályos 3D tetraéder $\mathbf{n}_i \in S^2 \subset \mathbb{R}^3$ ($i=1,\dots,4$) csúcsvektoraira $T^{(m)}(\mathbf{k}) = \sum_{i=1}^4(\mathbf{n}_i\cdot\mathbf{k})^m$ kifejtése $T^{(1)} = 0$, $T^{(2)}(\mathbf{k}) = \frac{4}{3}|\mathbf{k}|^2$, de $T^{(3)}(\mathbf{k}) = \frac{8}{\sqrt{3}}k_x k_y k_z \neq 0$ és $T^{(4)}_{xxxx} - 3T^{(4)}_{xxyy} = -\frac{8}{9} \neq 0$ momentumokat ad (\path{verify_paper27_continuum_lorentz_closure.py}). Az egyorientációjú $+K_4$-ben a térbeli inverzió hiánya miatt fellépő $T^{(3)} \neq 0$ tag paritássértő $d=5$ ($n=1$) lineáris diszperziót és kettőstörést kelt $M_*$-nál, ami $86.8$-szorosan sérti a LHAASO GRB~221009A korlátot \cite{LHAASO2024LIV} és $\sim 10^{15}$-szörösen a GRB-polarimetriát \cite{Liberati2013}. A $(+K_4\oplus -K_4)$ gyémántrács kiejti a páratlan momentumokat, de bármely $O(4) \to O(3)\times\mathbb{Z}_2^{(t)}$ bontás ($|T_d\times\mathbb{Z}_2| = 48$, $r=2$ invariánsok száma $2 > 1$) a CPSUV--Polchinski-tétel \cite{CPSUV2004,Polchinski2012} alapján 1-hurkos $d=4$ $|\Delta c_{ij}/c| \sim 10^{-3}$ sebességhasadást indukál.
+Legyen $\mathbf{n}_i \in S^2 \subset \mathbb{R}^3$ ($i = 1,2,3,4$) a szabályos 3D tetraéder $+K_4$ négy egységnyi csúcsvektora, $\mathbf{n}_1 = (1,1,1)^T/\sqrt{3}$, $\mathbf{n}_2 = (1,-1,-1)^T/\sqrt{3}$, $\mathbf{n}_3 = (-1,1,-1)^T/\sqrt{3}$, $\mathbf{n}_4 = (-1,-1,1)^T/\sqrt{3}$, amelyek kielégítik a $\mathbf{n}_i\cdot\mathbf{n}_j = \frac{4}{3}\delta_{ij} - \frac{1}{3}$ összefüggést. A legközelebbi szomszéd hopping $+K_4$ menti kifejtése generálja a $T^{(m)}(\mathbf{k}) \equiv \sum_{i=1}^4 (\mathbf{n}_i\cdot\mathbf{k})^m$ impulzus-multipólus momentumokat (szimbolikusan ellenőrizve a \path{verify_paper27_continuum_lorentz_closure.py} fájlban):
+\begin{equation}
+T^{(1)}(\mathbf{k}) = 0, \qquad
+T^{(2)}(\mathbf{k}) = \frac{4}{3}|\mathbf{k}|^2, \qquad
+T^{(3)}(\mathbf{k}) = \frac{8}{\sqrt{3}}\,k_x k_y k_z \neq 0, \qquad
+T^{(4)}_{xxxx} - 3\,T^{(4)}_{xxyy} = -\frac{8}{9} \neq 0.
+\label{eq:3d-k4-moments}
+\end{equation}
+\begin{enumerate}[label=(\roman*),leftmargin=1.9em,itemsep=2pt]
+\item \emph{Egyetlen orientációjú $+K_4$:} Bár $T^{(2)}(\mathbf{k})$ 3D-izotróp, a $+K_4$ nem centrálisan szimmetrikus ($\mathbf{n}_i \mapsto -\mathbf{n}_i \notin +K_4$). A nem eltűnő köbös oktupól $T^{(3)}(\mathbf{k}) \neq 0$ paritás-páratlan \emph{5-dimenziós} ($n=1$, lineáris $E/M_*$) vákuum-diszperziót és Myers--Pospelov-féle birefringenciát indukál $E_{\mathrm{QG},1} \sim M_* = 1{,}406\times 10^{18}\;\mathrm{GeV}$ energián. Ez sérti a LHAASO GRB~221009A korlátot, $E_{\mathrm{QG},1} \ge 10{,}0\,E_{\mathrm{Pl}} = 1{,}221\times 10^{20}\;\mathrm{GeV}$ \cite{LHAASO2024LIV}, $86{,}8\times$-es faktorral, és sérti a kozmológiai gamma-sugár polarimetriai korlátokat ($|\xi_{\mathrm{biref}}| \lesssim 10^{-16}$ \cite{Liberati2013}) $\sim 10^{15}\times$-es mértékben.
+\item \emph{Bipartit gyémántrács ($+K_4 \oplus -K_4$) és $3+1\mathrm{D}$ CPSUV-perkoláció:} A $+K_4$ párosítása $-K_4$-mal visszaállítja a térbeli inverziót, és eltünteti az összes páratlan momentumot, $T^{(2r+1)} \equiv 0$, de megőrzi a 3D köbös spin-4 anizotrópiát, $T^{(4)}_{xxxx} - 3\,T^{(4)}_{xxyy} = -8/9 \neq 0$. Ami még fontosabb, bármely $3+1\mathrm{D}$ diszkretizáció, amely az $O(4) \to O(3)\times\mathbb{Z}_2^{(t)}$ szimmetriát sérti (ahol $|T_d\times\mathbb{Z}_2^{(t)}| = 48$ már megenged $\dim\mathrm{Inv}_{T_d\times\mathbb{Z}_2}((\mathbb{R}^4)^{\otimes 2}) = 2 > 1$ invarianciát), rendelkezik a nyomtalan szimmetrikus $c_{\mu\nu} = \operatorname{diag}(-3,1,1,1)$ invariánssal. A CPSUV--Polchinski-tétel \cite{CPSUV2004,Polchinski2012} szerint az egyhurkos SM önenergiák $\Sigma(p)$, $|p| \sim M_*$-ig integrálva, elnyomatlan \emph{4-dimenziós} fénykúp-felhasadásokat generálnak, $|\Delta c_{ij}/c| \sim \delta g^2/(16\pi^2) \sim 10^{-3}$, amelyeket kizárnak a laboratóriumi Michelson--Morley üregrezonátorok és az asztrofizikai Cserenkov-korlátok ($|\Delta c/c| < 10^{-15}\text{--}10^{-22}$ \cite{KosteleckyMewes2002,Liberati2013}). \qedhere
+\end{enumerate}
 \end{proof}
 
 % =============================================================================
-\section{4D spin-felemelés (\texorpdfstring{$K_4 \to 2T \to \Lambda_{F_4} \cong \Lambda_{D_4}$}{K4 -> 2T -> F4}) és mindenhurkos \texorpdfstring{$\mathrm{Pin}(W(F_4))$}{Pin(W(F4))} pajzs}
+\section{A 24-cellás spinemelés és véges rangú invariáns tenzorok}
 \label{sec:24cell}
 % =============================================================================
 
-A szimpliciális-Clifford keretben a spinorok a $T \cong A_4$ ($|T|=12$) forgáscsoport $\mathrm{Spin}(3) \cong \mathrm{SU}(2) \cong S^3 \subset \mathbb{R}^4$ kétszeres fedése, a \textbf{bináris tetraédercsoport} ($2T$, $|2T| = 24 = 4!$) szerint transzformálódnak. $\mathbb{R}^4$-ben a $2T$ elemei pontosan a $24$ \textbf{Hurwitz-egységkvaterniót} ($\mathcal{H}^\times = \{\pm 1, \pm\mathrm{i}, \pm\mathrm{j}, \pm\mathrm{k}, \frac{1}{2}(\pm 1 \pm \mathrm{i} \pm \mathrm{j} \pm \mathrm{k})\}$) alkotják, amelyek a \textbf{szabályos 24-cella} csúcsai, és a legsűrűbb 4D gömbpakolási Bravais-rácsot ($\Lambda_{F_4} \cong \Lambda_{D_4}$, $\mathcal{V}_{D_4} = \{(\pm 1, \pm 1, 0, 0)/\sqrt{2}\}$) generálják \cite{Celmaster1982,BhanotBitarHellerNeuberger1990,BhanotBitarHellerNeuberger1991}. Ennek ortogonális pontcsoportja az $1152$ elemű $W(F_4)$ ($\mathrm{Spin}(8)$-trialitással kibővített hiperoktaéderes Weyl-csoport, $|W(F_4)| = 3\,|W(B_4)|$).
-
-\begin{theorem}[Mindenhurkos $\mathrm{Pin}(W(F_4))$ CPSUV-pajzs és a $d \le 7$ LIV eltűnése]
-\label{thm:wf4-shield}
-Az $\ell_*\Lambda_{D_4}$ 4D 24-cellás rácson ($\ell_*^{-1} = M_* = 1.4060\times 10^{18}\;\mathrm{GeV}$):
-\begin{enumerate}[label=(\roman*),leftmargin=1.9em,itemsep=2pt]
-\item \textbf{Egzakt $O(4)$ tenzorgyűrű-egyenértékűség $r = 5$ rangig:} A teljes $4^r$-dimenziós $(\mathbb{R}^4)^{\otimes r}$ tenzortéren (indexszimmetria-feltevés nélkül) a karakterátlag minden $r \in \{1,2,3,4,5\}$-re azonos az $O(4)$ és $\mathrm{SO}(4)$ invariáns altérrel:
+A~\ref{thm:3d-nogo}. Tétel megmutatja, hogy a kontinuumlimesz miért nem kezelheti a $K_4$-et 3D térbeli vázként. A szimplici-Clifford formalizmusban \cite{Olcsak2026JMP} azonban az alapvető szabadsági fokok olyan spinorok, amelyek a megfelelő tetraéderes forgáscsoport $T \cong A_4$ ($|T| = 12$) \emph{spin kettős fedésének} megfelelően transzformálódnak. Az univerzális fedési leképezés, $\pi\colon \mathrm{Spin}(3) \cong \mathrm{SU}(2) \to \mathrm{SO}(3)$ alatt a $\pi^{-1}(T)$ ősképe a \textbf{Bináris Tetraéder Csoport} $2T$:
 \begin{equation}
-\mathrm{Inv}_{W(F_4)}\!\bigl((\mathbb{R}^4)^{\otimes r}\bigr) \equiv \mathrm{Inv}_{O(4)}\!\bigl((\mathbb{R}^4)^{\otimes r}\bigr) \qquad \forall\, r \in \{1,2,3,4,5\},
+2T \subset \mathrm{Spin}(3) \cong \mathrm{SU}(2) \cong S^3 \subset \mathbb{R}^4, \qquad |2T| = 2\,|A_4| = 24 = 4! = N!.
+\label{eq:binary-tetrahedral}
 \end{equation}
-nevezetesen $\dim\mathrm{Inv}_{W(F_4)}((\mathbb{R}^4)^{\otimes r})_{r=1}^6 = (0, 1, 0, 3, 0, 16)$ ($\dim\mathrm{Inv}_{O(4)} = (0, 1, 0, 3, 0, 15)$), szemben a hiperkockás $W(B_4)$ ráccsal, amely már $r=4$-nél elbukik ($4 > 3$; lásd \ref{tab:tensor-hu}.\ táblázat és \ref{fig:wf4-hu}.\ ábra).
-\item \textbf{$32$ egyenlő oldalú háromszögű Wilson-plakett és $\mathrm{Pin}(W(F_4))$ Overlap-kovariancia:} Rácspontonként pontosan $32$ egyenlő oldalú háromszögű plakett ($\triangle = \{0, u, v\}$, $u\cdot v = +1/2$) alkot $W(F_4)$-invariáns mértékhatást \cite{Celmaster1982}, a Householder-tükrözésekből felépített $U_g \in \mathrm{Pin}(4)$ spinor-felemelések pedig a teljes $1152$ elemű $W(F_4)$ csoporton teljesítik a Neuberger-féle Overlap-operátor \cite{Neuberger1998,Luscher1998} egzakt kovarianciáját: $\max_{g\in W(F_4)}\|U_g^\dagger D_{\mathrm{ov}}(gk)U_g - D_{\mathrm{ov}}(k)\| = 1.56\times 10^{-15}$.
-\item \textbf{Minden $d \le 7$ LIV azonos eltűnése és $d=8$ predikció:} Mivel a bozonikus, mérték- és fermionhatás, valamint a $\mathcal{B}_{D_4}$ Brillouin-zóna is $\mathrm{Pin}(W(F_4))$-invariáns, minden hurokrendben azonosan eltűnik az összes $d=3,4,5,6,7$ Lorentz-sértő operátor ($|\Delta c_2/c_2| = 4.42\times 10^{-16}$, $|\Delta c_4/c_4| = 5.43\times 10^{-16}$). Az első anizotróp operátor $d=8$ ($n=4$), amelyre a Jacob--Piran \cite{JacobPiran2008} csoportsebesség-eltolódás:
+Figyelemre méltó módon a $2T$ csoport $24$ eleme, az egységnyi $S^3 \subset \mathbb{R}^4$ 3-gömbre ágyazva, pontosan a $24$ \textbf{Hurwitz-kvaternió egység}
+\begin{equation}
+\mathcal{H}^\times = \bigl\{\pm 1,\;\pm\mathrm{i},\;\pm\mathrm{j},\;\pm\mathrm{k},\;\tfrac{1}{2}(\pm 1 \pm \mathrm{i} \pm \mathrm{j} \pm \mathrm{k})\bigr\} \subset S^3 \subset \mathbb{R}^4,
+\label{eq:hurwitz-units}
+\end{equation}
+amelyek az önduális 4D reguláris politóp -- a \textbf{reguláris 24-cella} -- csúcsait alkotják, és generálják a $\mathcal{H} \equiv \Lambda_{F_4}$ Hurwitz-egész gyűrűt, amely a négy euklideszi dimenzióban az egyetlen legsűrűbb gömbpakolású Bravais-rácsot adja \cite{Celmaster1982,BhanotBitarHellerNeuberger1990,BhanotBitarHellerNeuberger1991}. Egy ortogonális $45^\circ$-os hasonlósági transzformációtól és $\sqrt{2}$ átskálázástól eltekintve, $\Lambda_{F_4} \cong \Lambda_{D_4}$ a $24$ egységnyi legközelebbi szomszéd kötésvektorral rendelkezik:
+\begin{equation}
+\mathcal{V}_{D_4} = \left\{\frac{1}{\sqrt{2}}(\pm 1, \pm 1, 0, 0) \;\text{és minden koordináta-permutáció}\right\} \subset S^3, \qquad |\mathcal{V}_{D_4}| = \binom{4}{2}\cdot 2^2 = 24.
+\label{eq:d4-roots}
+\end{equation}
+A $\mathcal{V}_{D_4}$-t megőrző teljes ortogonális pontcsoport (amelyet a $W(B_4)$ csoport $4!\cdot 2^4 = 384$ előjeles koordináta-permutációja együtt generál a hatodrendű $\mathrm{Spin}(8)$ trialitás-mátrixszal, $H_{\mathrm{tri}} = \frac{1}{2}\begin{psmallmatrix} 1 & -1 & -1 & -1 \\ 1 & 1 & 1 & -1 \\ 1 & -1 & 1 & 1 \\ 1 & 1 & -1 & 1 \end{psmallmatrix}$) a $W(F_4) \subset O(4)$ Weyl-csoport, amelynek rendje $|W(F_4)| = 3\,|W(B_4)| = 1\,152$, valódi részcsoportja pedig a $576$-od rendű $W^+(F_4) = W(F_4) \cap \mathrm{SO}(4)$.
+Az itt felírt mátrixra $H_{\mathrm{tri}}^3=-I_4$. Mivel $-I_4\in W(B_4)$, a három mellékosztály változatlan marad; maga $-H_{\mathrm{tri}}$ harmadrendű.
+
+\begin{theorem}[Véges rangú invariáns tenzorok és feltételes következmények]
+\label{thm:wf4-shield}
+Tekintsünk skalár, Yang--Mills mértékelméleti, valamint királis Overlap/Domain-Wall fermion mezőket, amelyeket a 4D 24-cellás $\ell_*\Lambda_{D_4}$ rácson diszkretizálunk $\ell_*^{-1} = M_* = 1{,}4060\times 10^{18}\;\mathrm{GeV}$ mellett:
+\begin{enumerate}[label=(\roman*),leftmargin=1.9em,itemsep=2pt]
+\item \textbf{Pontos tenzorgyűrű-ekvivalencia az 5. rangig:} A teljes $4^r$-dimenziós tenzoralgebrán $(\mathbb{R}^4)^{\otimes r}$ (index-szimmetriára vonatkozó feltételezések nélkül) a $W(F_4)$ és $W^+(F_4)$ feletti karakterösszegzés pontos egyezést ad a folytonos $O(4)$ és $\mathrm{SO}(4)$ csoportokkal minden $r \in \{1,2,3,4,5\}$ rangra:
+\begin{equation}
+\begin{aligned}
+\mathrm{Inv}_{W(F_4)}\!\bigl((\mathbb{R}^4)^{\otimes r}\bigr) &\equiv \mathrm{Inv}_{O(4)}\!\bigl((\mathbb{R}^4)^{\otimes r}\bigr), \quad
+\mathrm{Inv}_{W^+(F_4)}\!\bigl((\mathbb{R}^4)^{\otimes r}\bigr) \equiv \mathrm{Inv}_{\mathrm{SO}(4)}\!\bigl((\mathbb{R}^4)^{\otimes r}\bigr) \\
+&\forall\, r \in \{1,2,3,4,5\}.
+\end{aligned}
+\label{eq:tensor-ring-equivalence}
+\end{equation}
+Konkrétan $\dim\mathrm{Inv}_{W(F_4)}((\mathbb{R}^4)^{\otimes r})_{r=1}^6 = (0, 1, 0, 3, 0, 16)$, szemben a $\dim\mathrm{Inv}_{O(4)} = (0, 1, 0, 3, 0, 15)$ értékekkel, míg egy standard hiperkockarács $W(B_4)$ esetén az egyezés már az $r = 4$ rangnál megbukik ($\dim\mathrm{Inv}_{W(B_4)}((\mathbb{R}^4)^{\otimes 4}) = 4 > 3$).
+\item \textbf{Pontos $W(F_4)$ mérték-plakett hatás és $\mathrm{Pin}(W(F_4))$ Overlap kovariancia:} A $\Lambda_{D_4}$ rács minden rácspontja $96$ egyenlő oldalú háromszög alakú minimális plakettre illeszkedik ($32$ pontonként, a csúcsok háromszoros számlálásának eltávolítása után) $\triangle = \{0, u, v\}$ ($u, v, u-v \in \mathcal{V}_{D_4}$, $u\cdot v = +1/2$), amelyeken a $W(F_4)$ tranzitívan hat \cite{Celmaster1982}, meghatározva egy $W(F_4)$-invariáns Wilson mértékhatást, $S_{\mathrm{YM}}[U] = \beta_g\sum_{\triangle}\bigl(1 - \frac{1}{d_R}\mathrm{Re}\,\mathrm{Tr}\,U_{\triangle}\bigr)$. Továbbá a 24-cellás naiv Dirac vektorra $S_\mu(k) = \frac{1}{6}\sum_{v\in\mathcal{V}_{D_4}} v_\mu\sin(v\cdot k)$, a skalár Laplace-operátorra $\widehat{C}_{D_4}(k) = \frac{1}{3}\sum_{v\in\mathcal{V}_{D_4}}[1 - \cos(v\cdot k)] = k^2 + \mathcal{O}(k^6)$, valamint Neuberger Ginsparg--Wilson Overlap operátorára \cite{Neuberger1998,Luscher1998}
+\begin{equation}
+D_{\mathrm{ov}}(k) = \frac{1}{\ell_*}\Bigl(\mathbb{I}_4 + \gamma_5\,\mathrm{sgn}\bigl(H_W(k)\bigr)\Bigr), \qquad
+H_W(k) = \gamma_5\Bigl(\mathrm{i}\sum_{\mu=1}^4 \gamma_\mu S_\mu(k) + \frac{r_W}{2}\widehat{C}_{D_4}(k) - m_0\Bigr),
+\label{eq:overlap-def}
+\end{equation}
+minden $g \in W(F_4)$ ortogonális transzformáció rendelkezik egy explicit Clifford-spinor emeléssel, $U_g \in \mathrm{Pin}(4)$, amely kielégíti a $U_g^\dagger \gamma_\mu U_g = \sum_\nu g_{\mu\nu}\gamma_\nu$ és $U_g^\dagger \gamma_5 U_g = (\det g)\gamma_5$ összefüggéseket, valamint a pontos operátorkovarianciát:
+\begin{equation}
+U_g^\dagger\,D_{\mathrm{ov}}(g k)\,U_g = D_{\mathrm{ov}}(k) \qquad \forall\, g \in W(F_4), \;\; \forall\, k \in \mathcal{B}_{D_4}.
+\label{eq:pin4-covariance}
+\end{equation}
+\item \textbf{Feltételes véges rangú szelekciós szabály:} Mivel a skalár, a 32-háromszöges mérték- és az Overlap fermion hatások, valamint a $\mathcal{B}_{D_4}$ Brillouin-zóna invariánsak a $\mathrm{Pin}(W(F_4))$ alatt, a szimmetriát megőrző szektorokban a perturbatív együtthatóknak a megfelelő teljes rang invariáns tenzoraiban kell elhelyezkedniük. Az ötödik rangig a folytonos csoport invariáns terével való egyezés kizárja az anizotrópiát, de kizárólag ezekre a tenzorstruktúrákra nézve. Az operátordimenzió szerinti bármely állítás független, kimerítő operátorklasszifikációt igényel.
+\item \textbf{Szemléltető dimenzió-8 becslés.} A megadott fermion-bilineáris operátorosztályban a hatodik rang teszi lehetővé először egy anizotrop, öt deriváltat tartalmazó tagot. A következő értékek szemléltető jellegűek, feltételezve egy nullától különböző, egységnyire normált együtthatót és a megadott diszperziós ansatzot; a szimmetria sem az együtthatót, sem annak előjelét nem rögzíti:
 \begin{equation}
 \frac{|\delta v_g(E)|}{c} = \frac{5}{2}\left(\frac{E}{M_*}\right)^{\!4} =
 \begin{cases}
-\mathbf{6.72\times 10^{-56}} \;(\Delta t = \mathbf{6.02\times 10^{-39}\;\mathrm{s}}), & \text{GRB~221009A } (18\;\mathrm{TeV}), \\[3pt]
-\mathbf{6.40\times 10^{-29}} \ll 10^{-22}, & \text{UHECR } (10^{20}\;\mathrm{eV}).
+\mathbf{6{,}72\times 10^{-56}} \;(\Delta t = \mathbf{6{,}02\times 10^{-39}\;\mathrm{s}}), & \text{GRB~221009A } (18\;\mathrm{TeV}), \\[3pt]
+\mathbf{6{,}40\times 10^{-29}} \ll 10^{-22}, & \text{UHECR-k } (10^{20}\;\mathrm{eV}).
 \end{cases}
+\label{eq:d8-predictions}
 \end{equation}
 \end{enumerate}
 \end{theorem}
 
+\begin{proof}
+(i) Bármely véges $G \subset O(4)$ részcsoport esetén a $(\mathbb{R}^4)^{\otimes r}$ invariáns alterének dimenzióját pontosan a karakterátlag adja meg: $\dim\mathrm{Inv}_G((\mathbb{R}^4)^{\otimes r}) = \frac{1}{|G|}\sum_{g\in G}(\mathrm{Tr}\,g)^r$, mivel $\mathrm{Tr}_{V^{\otimes r}}(g) = (\mathrm{Tr}_V\,g)^r$. Mind az $1\,152$ mátrix $g \in W(F_4) = \{H_{\mathrm{tri}}^a B : a \in \{0,1,2\},\; B \in W(B_4)\}$ explicit felépítése a \path{verify_paper27_continuum_lorentz_closure.py} fájlban a $\frac{1}{1152}\sum_{g\in W(F_4)}(\mathrm{Tr}\,g)^r = (0, 1, 0, 3, 0, 16, 0, 126)$ eredményt adja $r = 1,\dots,8$ esetén, míg $\dim\mathrm{Inv}_{O(4)}((\mathbb{R}^4)^{\otimes 2m}) = (2m-1)!! = (1, 3, 15, 105)$ (amelyet a páronkénti Kronecker-kontrakciók $\delta_{\mu_1\mu_2}\cdots\delta_{\mu_{2m-1}\mu_{2m}}$ feszítenek ki), páratlan $r$ esetén pedig $0$. Mivel $\mathrm{Inv}_{O(4)} \subseteq \mathrm{Inv}_{W(F_4)}$ (mert $W(F_4) \subset O(4)$), és dimenzióik egybeesnek $r \in \{1,2,3,4,5\}$ esetén, az alterek azonosak! Hasonlóképpen, a $576$ valódi forgatásra $g \in W^+(F_4)$ szorítkozva $(0, 1, 0, 4, 0)$ adódik, ami megegyezik $\mathrm{Inv}_{\mathrm{SO}(4)}$-vel ($3$ darab $\delta\otimes\delta$ kontrakció plusz $\varepsilon_{\mu\nu\rho\sigma}$ $r = 4$-nél). Ezzel szemben $W(B_4)$ esetén $\frac{1}{384}\sum_{B\in W(B_4)}(\mathrm{Tr}\,B)^4 = 4 > 3$ adódik a hiperkockaszerű tenzor $\sum_{a=1}^4 e_a^{\otimes 4}$ miatt, amely egy nullától különböző dimenzió-4 $(k_F)_{\mu\nu\rho\sigma}$ mértékanizotrópiát enged meg még $d = 4$ esetén is.
+
+(ii) A $\{u,v\} \subset \mathcal{V}_{D_4}$ rendezetlen párok számolása $u\cdot v = +1/2$ feltétellel ($\|u - v\|^2 = 1 + 1 - 1 = 1 \implies u - v \in \mathcal{V}_{D_4}$) $96$ csúcs-gyökereztetett párt ad az origónál; mivel minden egyenlő oldalú háromszögnek $\triangle = \{0, u, v\}$ $3$ csúcsa van, soronként $96/3 = 32$ egyedi háromszögletű plakett adódik (a 4-linkes koordináta-négyzetek használata pedig megtörné a $W(F_4) \to W(B_4)$ redukciót). Spinorok esetén minden $g \in W(F_4)$ felbomlik Householder-tükrözések szorzatára: $g = R(n_1)\cdots R(n_m)$, ahol $R(n)_{\mu\nu} = \delta_{\mu\nu} - 2 n_\mu n_\nu$ ($\|n\| = 1$). Minden tükrözést $U_{R(n)} \equiv \gamma_5(n\cdot\gamma) \in \mathrm{Pin}(4)$ alakban emelve teljesül $U_{R(n)}^\dagger \gamma_\mu U_{R(n)} = R(n)_{\mu\nu}\gamma_\nu$ és $U_{R(n)}^\dagger \gamma_5 U_{R(n)} = -\gamma_5$. Így bármely $g \in W(F_4)$ esetén (mind valódi $\det g = +1$, mind improprius $\det g = -1$) $U_g^\dagger H_W(g k) U_g = (\det g)\,H_W(k)$, tehát $\mathrm{sgn}$ örökli a $(\det g)$ tényezőt, amely a $(\det g)^2 \equiv +1$ révén megszorozza a külső $(\det g)\gamma_5$ tényezőt a \eqref{eq:overlap-def} egyenletben, ezáltal azonosan igazolva a \eqref{eq:pin4-covariance} egyenletet! Az összes $1\,152$ mátrixra $g \in W(F_4)$ elvégzett közvetlen numerikus kiértékelés megerősíti, hogy $\max_{g\in W(F_4)}\|U_g^\dagger D_{\mathrm{ov}}(gk)U_g - D_{\mathrm{ov}}(k)\| = 1{,}56\times 10^{-15}$.
+
+(iii)--(iv) Egy meglévő perturbatív sorfejtés esetén, amelynek hatása, mértéke, regulátora és integrálási tartománya csoportinvariáns, a $q_a\mapsto gq_a$ helyettesítés a megfelelő együtthatók kovarianciáját adja. Az a rang, amelyre (i) vonatkozik, a \emph{teljes} tenzorrang, beleértve az összes külső indexet, valamint a derivált indexeket is. Ez nem operátorosztályozás. A repülési idő becslése egy külön feltételezett diszperziót és együtthatót használ.
+\end{proof}
+
 \begin{table}[!htbp]
 \centering
-\caption{Az $(\mathbb{R}^4)^{\otimes r}$ tenzortér egzakt invariáns dimenziói ($r = 1,\dots,6$) és a megfelelő SME / LIV diszperziós operátorok.}
-\label{tab:tensor-hu}
+\caption{Egzakt, teljes-tenzor rögzített-tér dimenziók. Az operátorpéldák szemléltető jellegűek, és nem osztályoznak minden operátort egy adott tömegdimenzió esetén.}
+\label{tab:tensor-invariants}
 \vspace{0.35em}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{1.16}
+\renewcommand{\arraystretch}{1.18}
 \begin{tabularx}{\textwidth}{c >{\raggedright\arraybackslash}X c c c c >{\raggedright\arraybackslash}X}
 \toprule
-\textbf{Rang} & \textbf{Fizikai SME / EFT osztály} & \textbf{3D $+K_4\times\mathbb{Z}_2$} & \textbf{$W(B_4)$} & \textbf{24-cella $W(F_4)$} & \textbf{$O(4)$} & \textbf{24-cellás kontinuum státusz} \\
+\textbf{Rang} & \textbf{Fizikai SME / EFT osztály} & \textbf{3D $+K_4\times\mathbb{Z}_2$} & \textbf{$W(B_4)$} & \textbf{24-cella $W(F_4)$} & \textbf{$O(4)$} & \textbf{24-cella kontinuum státusz} \\
 \midrule
-$r = 1$ & $d = 3$: $b_\mu\bar{\psi}\gamma^5\gamma^\mu\psi$ & $0$ & $0$ & $\mathbf{0}$ & $0$ & Azonosan $0$ (minden hurokban) \\
-$r = 2$ & $d = 4$: $c_{\mu\nu}\bar{\psi}\gamma^\mu D^\nu\psi$ & $2$ (CPSUV) & $1$ & $\mathbf{1}$ ($\delta_{\mu\nu}$) & $1$ & Azonosan $0$ ($|\Delta c_2/c_2| < 10^{-15}$) \\
-$r = 3$ & $d = 5$: $n=1$ lineáris LIV & $1$ ($k_x k_y k_z$) & $0$ & $\mathbf{0}$ & $0$ & Azonosan $0$ (minden hurokban) \\
-$r = 4$ & $d = 4$: $(k_F)_{\mu\nu\rho\sigma}$; $d=6$ ($n=2$) & $11$ & $4$ ($k_F \neq 0$) & $\mathbf{3}$ ($\delta\otimes\delta$) & $3$ & Azonosan $0$ (mind a $19$ $k_F \equiv 0$) \\
-$r = 5$ & $d = 7$: $n=3$ köbös LIV & $20$ & $0$ & $\mathbf{0}$ & $0$ & Azonosan $0$ (minden hurokban) \\
-$r = 6$ & $d = 8$: $n=4$ negyedrendű LIV & $111$ & $31$ & $\mathbf{16}$ ($15 + I_6$) & $15$ & 1.\ tag: $\frac{5}{2}(E/M_*)^4 = 6.7\times 10^{-56}$ \\
+$r = 1$ & $d = 3$: $b_\mu\bar{\psi}\gamma^5\gamma^\mu\psi$ & $0$ & $0$ & $\mathbf{0}$ & $0$ & Nincs extra teljes-tenzor invariáns ezen a rangon \\
+$r = 2$ & $d = 4$: $c_{\mu\nu}\bar{\psi}\gamma^\mu D^\nu\psi$ & $2$ (CPSUV) & $1$ & $\mathbf{1}$ ($\delta_{\mu\nu}$) & $1$ & Nincs extra teljes-tenzor invariáns ezen a rangon \\
+$r = 3$ & $d = 5$: $n=1$ lineáris LIV / birefringencia & $1$ ($k_x k_y k_z$) & $0$ & $\mathbf{0}$ & $0$ & Nincs extra teljes-tenzor invariáns ezen a rangon \\
+$r = 4$ & $d = 4$: $(k_F)_{\mu\nu\rho\sigma}$; $d=6$ ($n=2$) & $11$ & $4$ ($k_F \neq 0$) & $\mathbf{3}$ ($\delta\otimes\delta$) & $3$ & Nincs extra teljes-tenzor invariáns ezen a rangon \\
+$r = 5$ & $d = 7$: $n=3$ köbös LIV & $20$ & $0$ & $\mathbf{0}$ & $0$ & Nincs extra teljes-tenzor invariáns ezen a rangon \\
+$r = 6$ & $d = 8$: $n=4$ kvartikus LIV & $111$ & $31$ & $\mathbf{16}$ ($15 + I_6$) & $15$ & Anizotrópia megengedett; az együttható nincs rögzítve \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -132,80 +212,214 @@ $r = 6$ & $d = 8$: $n=4$ negyedrendű LIV & $111$ & $31$ & $\mathbf{16}$ ($15 + 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.99\textwidth]{../figures/fig1_24cell_WF4_isotropy_and_GRB_bounds.pdf}
-\caption{\textbf{(a)} Az invariáns tenzoraltér dimenziói $r=1..6$ rangra: a 24-cellás $W(F_4)$ csoport $r=5$-ig hajszálpontosan megegyezik a folytonos $O(4)$-gyel. \textbf{(b)} A $|\delta v_g(E)/c|$ csoportsebesség-eltolódás összevetése a LHAASO GRB~221009A \cite{LHAASO2024LIV} és Pierre Auger korlátokkal.}
-\label{fig:wf4-hu}
+\caption{\textbf{(a)} Egzakt invariáns tenzorgyűrű-dimenziók $\dim\mathrm{Inv}_G((\mathbb{R}^4)^{\otimes r})$, összehasonlítva a 3D $+K_4\times\mathbb{Z}_2^{(t)}$ ($|G|=48$), a hiperkockaszerű $W(B_4)$ ($|G|=384$), a 24-cella pontcsoport $W(F_4)$ ($|G|=1\,152$), valamint a folytonos $O(4)$ esetét: a rögzített terek $r = 5$-ig egybeesnek. \textbf{(b)} Szemléltető törtrészű csoportsebesség-eltolódás egységnyi együtthatóra $|\delta v_g(E)/c|$ esetén $M_* = 1{,}406\times 10^{18}\;\mathrm{GeV}$ mellett, a LHAASO GRB~221009A ($18\;\mathrm{TeV}$) \cite{LHAASO2024LIV} és a Pierre Auger UHECR ($10^{20}\;\mathrm{eV}$) korlátaival összevetve.}
+\label{fig:wf4-grb}
 \end{figure}
 
 % =============================================================================
-\section{Osterwalder--Schrader pozitivitás, királis duplikátumok és \texorpdfstring{$R^2$}{R2} + CDT}
+\paragraph{A véges szimmetriahatár egzakt skalár tanúja.}
+Az Eq.~\eqref{eq:d4-roots}-beli 24 egység $D_4$ gyök esetén írjuk
+$P_j(k)=\sum_v(v\cdot k)^j$. Az egyes koordinátapárokon vett független előjelek
+$P_2=6|k|^2$-t és $P_4=3|k|^4$-t adnak, míg minden páratlan momentum eltűnik.
+Hatodfokon $P_6(e_1)=3/2$, de
+$P_6((e_1+e_2)/\sqrt2)=9/4$. Ez az invariáns polinom nem
+$O(4)$-invariáns. Egy megengedett rang-hat anizotrópiát ad,
+nem pedig egy nullától különböző, sugárzás útján generált együtthatót. Az orientált rang-hat szám $26$, szemben a $\mathrm{SO}(4)$ esetén adódó $25$-tel:
+a $\mathrm{Spin}(4)$ komplexifikált vektora $\mathbf 2\otimes\mathbf 2$,
+és mindkét $\mathrm{SU}(2)$ tényezőnek öt szingulettje van hat dublettben.
+Így a bővülés mindkét orientációs konvenció esetén bekövetkezik.
+Egy teljes operátorbázisnak figyelembe kell vennie a spint, a mértékindexeket, a kontrakciókat,
+valamint a tényleges hatás és állapot szimmetriáit.
+
+\section{Egylépéses geometria, szabad dublerek, és \texorpdfstring{$R^2$}{R2} + CDT}
 \label{sec:os-cdt}
 % =============================================================================
 
-\begin{theorem}[Reflexiós pozitivitás, királis $\mathrm{Spin}(10)$ és Hawking--Luttrell $R^2$ + CDT]
+Osterwalder--Schrader-rekonstrukció \cite{OsterwalderSchrader1973} azokat a Schwinger-függvényeket érinti, amelyek kielégítik a teljes rekonstrukciós hipotéziseket, beleértve a reflexiós pozitivitást. Ilyen kölcsönható kontinuum-konstrukciót itt nem adunk meg. A következő diagnosztikák különálló véges vagy kvadratikus szektorokat tárgyalnak.
+
+\subsection{Egy reflexiópozitív skalártér-akció a 24-cellás rácson}
+\label{sec:scalar-site-reflection}
+Legyen $\mathcal L_a=(a/\sqrt2)D_4$, ahol $a$ a legközelebbi szomszéd
+távolsága és $D_4=\{n\in\mathbb Z^4:\sum_i n_i\text{ páros}\}$.
+Egy véges, reflexiószimmetrikus tartományon, rögzített nulla külső résszel,
+tekintsük a valós skalártér-akciót
+\begin{equation}
+ S[\phi]=\sum_x V_x(\phi_x)
+    +\frac{1}{6a^2}\sum_{\langle x,y\rangle}(\phi_x-\phi_y)^2 .
+ \label{eq:d4-scalar-action}
+\end{equation}
+Minden irányítatlan legközelebbi-szomszéd kötést egyszer számolunk; a
+helyi potenciálok reflexiószimmetrikusak, és az állapotösszeg véges.
+Egy példa erre egy pozitív tömegű Gauss-eloszlás vagy egy stabil lokális
+kvartikus tag.
+
+A $\theta:n_0\mapsto -n_0$ helyi reflexió megőrzi $D_4$-et.
+Minden legközelebbi-szomszéd kötés legfeljebb eggyel változtatja meg
+$n_0$-t, így a két szigorú félrész között nincs kötés. A $\phi_0$ mező
+feltételezése az $n_0=0$ síkon ezért függetlenné teszi a két szigorú
+félmezőt; feltételes eloszlásaik egymás reflexiós képei. Következésképp
+bármely, a nemnegatív félrészen értelmezett négyzetesen integrálható
+$F$ funkcionál, beleértve a határmezőt is, teljesíti az
+\begin{equation}
+ \big\langle\overline{F(\theta\phi)}F(\phi)\big\rangle
+  =\int \left|\mathbb E[F\mid\phi_0]\right|^2\,
+        \mathrm d\mu_0(\phi_0)\ge0 ,
+ \label{eq:d4-scalar-os}
+\end{equation}
+összefüggést, ahol $\mu_0$ a szelet-marginális eloszlás. Ez egy
+mértékszintű helyi reflexiós állítás a megadott skalártér-akcióra,
+beleértve annak helyi, kölcsönható változatát is. A kvadratikus
+akció puszta pozitivitása ezt önmagában nem vonja maga után: egy
+tükrözött Gauss-pár, melynek precíziós mátrixa
+$\bigl(\begin{smallmatrix}3&1\\1&3\end{smallmatrix}\bigr)$,
+szigorúan pozitív precíziós mátrixszal rendelkezik, mégis a
+kovarianciája $C_{+,-}=-1/8$.
+
+A szabad, tömeges esetben az inverz kovariancia szimbóluma végtelen
+térfogatban $m^2+D_a(k)$. A \eqref{eq:d4-roots} egyenletben szereplő
+egységgyökök $v$ felhasználásával,
+\begin{align}
+ D_a(k)&=\frac{1}{3a^2}\sum_v[1-\cos(a\,v\cdot k)]\nonumber\\
+ &=|k|^2-\frac{a^2}{24}|k|^4+\frac{a^4}{2160}P_6(k)+R_a(k),
+ &|R_a(k)|&\le \frac{a^6|k|^8}{5040}.
+ \label{eq:d4-scalar-symbol}
+\end{align}
+Ez a $P_2=6|k|^2$, $P_4=3|k|^4$ összefüggésekből és a koszinuszos
+maradéktagból következik, $|v|=1$ mellett. Azonos $\kappa$
+impulzusnagyságnál az $(e_1+e_2)/\sqrt2$ diagonális és az $e_1$ axiális
+szimbólum különbsége $a^4\kappa^6/2880+O(a^6\kappa^8)$, azaz nem nulla.
+Az inverz szimbólum egyenletesen konvergál rögzített kompakt
+impulzushalmazokon $m>0$ esetén, ami ott egy tömeges szabad
+propagátor-limeszt ad. A bizonyítás nem kötés-reflexiós, nem
+királis mértékelméleti, nem gravitációs és nem kölcsönható
+kontinuum-tétel. A kísérő Paper~27 szkript,
+\texttt{verify\_d4\_scalar\_reflection.py}, ellenőrzi a momentumokat,
+a véges tükrözött kovarianciákat, a kvartikus faktorizációt és a
+rossz kötések kontrollját.
+
+\begin{theorem}[Véges rácsdiagnosztika és kvadratikus szkalaron szektor]
 \label{thm:os-cdt}
-Az $\ell_*\Lambda_{D_4}$ 24-cellás rácson:
+A 4D 24-cellás $\ell_*\Lambda_{D_4}$ rácson:
 \begin{enumerate}[label=(\roman*),leftmargin=1.9em,itemsep=2pt]
-\item \textbf{Egzakt egy-időszeletes bozonikus/mérték OS-pozitivitás:} A $24$ él $(6\;\text{előre}, 12\;\text{térbeli}, 6\;\text{hátra})$ időszelet-szerkezetű, és mind a $32$ egyenlő oldalú háromszögű plakett $|\Delta x_0| \le 1$ szeletet hidal át, így a Lüscher-tétel \cite{Luscher1977} garantálja a véges-$\ell_*$-beli pozitív önadjungált transzfermátrixot.
-\item \textbf{Királis $\mathrm{Spin}(10)$ duplikátumok és 5D Domain-Wall vs.\ 4D Overlap:} A naiv 24-cellás Dirac-vektor $40$ Brillouin-zónabeli zérushelyéből ($1$ fizikai módus $k=0$-nál + $39$ duplikátum $\widehat{C}_{D_4} \in \{8, \frac{28}{3}, \frac{32}{3}\} \ge 8$ értékkel) mind a $39$ duplikátumot $2 M_*$ tömegre emeli a $D_{\mathrm{ov}}$ operátor $m_0 \in (0, 4 r_W)$ mellett ($\mathbf{16}_F\otimes\mathbf{16}_F \not\supset \mathbf{1}$, $\Omega_5^{\mathrm{Spin}}(B\mathrm{Spin}(10)) = 0$). A 4D $D_{\mathrm{ov}}$ az exponenciálisan lokalizált farkak \cite{HernandezJansenLuscher1999} miatt aszimptotikusan ($\mathcal{O}(e^{-|t|/\ell_*})$ pontosságig) teljesíti az OS-pozitivitást \cite{Luscher2001}, míg véges $\ell_*$-nél az 5D Kaplan/Shamir Domain-Wall felemelés \cite{FurmanShamir1995} egzakt pozitív 5D transzfermátrixszal bír (\ref{fig:overlap-hu}.\ ábra).
-\item \textbf{Hawking--Luttrell Starobinsky-diagonalizáció, $|\nu|=1$ CDT és $d_S(\sigma) \to 4$:} Wick-forgatás alatt ($S_E = -\mathrm{i}S_L$ \cite{HawkingLuttrell1984}) az $\Omega_E \equiv \Omega + \frac{\chi}{6 M_{\mathrm{inf}}^2}$ Einstein-keretbeli konformfaktor és a $\chi$ skalaron egzaktul szétválasztja a kvadratikus euklideszi hatást:
+\item \textbf{Egylépéses geometria.} Az $x_0$ mentén a legközelebbi linkek $6$ előre, $12$ térszerű és $6$ hátra irányulóra bomlanak. A legközelebbi háromszögek legfeljebb egy időlépést fognak át. Ez a geometriai tény nem azonos az kölcsönható mérték reflexiós pozitivitásával; ahhoz pozitív transzfer-konstrukció, illetve az összes pozitív idejű funkcionálra vonatkozó megfelelő egyenlőtlenségek szükségesek.
+\item \textbf{Királis $\mathrm{Spin}(10)$ dublőr-leemelés és az 5D doménfal kontra 4D overlap pozitivitás:} A $\mathcal{B}_{D_4}$ fundamentális Brillouin-zónán belül a naiv 24-cellás Dirac-vektor $S_\mu(k)$ pontosan $40$ nemekvivalens pontban tűnik el: a fizikai origóban $k = 0$ ($\widehat{C}_{D_4}(0) = 0$), plusz $39$ Brillouin-zóna-dublőr, amelyekre $\widehat{C}_{D_4}(k_{\mathrm{doub}}) \in \{8, \frac{28}{3}, \frac{32}{3}\} \ge 8$. Bármely $m_0 \in (0, 4 r_W)$ esetén a $D_{\mathrm{ov}}(k)$ (lásd \eqref{eq:overlap-def}) a $k = 0$ pontban megőriz egyetlen tömeg nélküli királis $\mathbf{16}_F$ módust, miközben mind a $39$ dublőrt $|D_{\mathrm{ov}}| \sim 2 M_*$ szintre emeli, mértékszimmetriát sértő bilineáris tömegek nélkül ($\mathbf{16}_F \otimes \mathbf{16}_F = \mathbf{10}_s \oplus \mathbf{126}_s \oplus \mathbf{120}_a \not\supset \mathbf{1}$; globális spin-bordizmus anomália $\Omega_5^{\mathrm{Spin}}(B\mathrm{Spin}(10)) = 0$). Mivel $\mathrm{sgn}(H_W)$ exponenciálisan lokalizált farokkal rendelkezik, $\|D_{\mathrm{ov}}(x,y)\| \lesssim C e^{-\gamma|x-y|/\ell_*}$ \cite{HernandezJansenLuscher1999}, a 4D overlap operátor \emph{aszimptotikusan} kielégíti az OS-pozitivitást a kontinuumrezsimben $p\ell_* \ll 1$ egészen $\mathcal{O}(e^{-|t|/\ell_*})$ kontaktfarkakig \cite{Luscher2001}, míg a \emph{pontos véges-$\ell_*$ reflexiós pozitivitás} az 5D Kaplan/Shamir doménfal-felemelésben áll fenn $\Lambda_{D_4} \times \{1,\dots,L_5\}$ rácson ($L_5 \to \infty$) \cite{FurmanShamir1995}, amely ugyanazt a $\mathrm{Pin}(W(F_4))$ szimmetriát hordozza.
+\item \textbf{Hawking--Luttrell-féle euklideszi Starobinsky-diagonalizáció, $|\nu|=1$ CDT-gyógymód és $d_S(\sigma) \to 4$:} A $t = -\mathrm{i}\tau_E$ Wick-forgatás alatt ($S_E = -\mathrm{i}S_L$ \cite{HawkingLuttrell1984}), a nem tachionikus Lorentz-féle Starobinsky-hatás $S_L = \int\mathrm{d}^4x\sqrt{-g}\,\frac{M_{\mathrm{Pl}}^2}{2}\bigl(R + \frac{R^2}{6 M_{\mathrm{inf}}^2}\bigr)$ a következőbe képződik le: $S_E = -\int\mathrm{d}^4x_E\sqrt{g_E}\,\frac{M_{\mathrm{Pl}}^2}{2}\bigl(R_E + \frac{R_E^2}{6 M_{\mathrm{inf}}^2}\bigr)$. Konform-sík fluktuációkon $g_{\mu\nu}^E = e^{2\Omega}\delta_{\mu\nu}$, bevezetve a segéd-szkalaront $\chi$ és áttérve az Einstein-keret konform faktorára $\Omega_E \equiv \Omega + \frac{\chi}{6 M_{\mathrm{inf}}^2}$, a kvadratikus euklideszi hatás azonosan diagonalizálódik az alábbi alakra:
 \begin{equation}
 S_E^{(2)}[\Omega_E, \chi] = \int \frac{\mathrm{d}^4k}{(2\pi)^4}\left[
 -3 M_{\mathrm{Pl}}^2 k^2\,|\tilde{\Omega}_E(k)|^2
 + \frac{M_{\mathrm{Pl}}^2}{12 M_{\mathrm{inf}}^4}\,\bigl(k^2 + M_{\mathrm{inf}}^2\bigr)\,|\tilde{\chi}(k)|^2
-\right],
+\right].
+\label{eq:hawking-luttrell}
 \end{equation}
-ahol a $\chi$ skalaron pozitív hatású, szellemmentes spin-0 módus ($d_S^{\mathrm{UV}} = 4$), a nem-propagáló Einstein-keretbeli $\Omega_E$ konform kényszert pedig az $|\nu|=1$ kauzális szeletelési szabály gyógyítja ki a CDT sajátidő-Faddeev--Popov mechanizmusával azonosan \cite{DasguptaLoll2001,AmbjornJurkiewiczLoll2004}. A végtelen $\Lambda_{D_4}$ rácson a hőmag spektrális dimenziója $d_S(\sigma) = 4 + \frac{\ell_*^2}{2\sigma} + \mathcal{O}(\sigma^{-2})$ ($d_S(25\ell_*^2) = 4.0203$, $d_S(100\ell_*^2) = 4.0050 \to 4.0000$).
+Így a $+R^2/(6 M_{\mathrm{inf}}^2)$ tag egy szigorúan pozitív hatású, szellemmentes relativisztikus spin-0 szkalaront $\chi$ ad hozzá ($m_\chi = M_{\mathrm{inf}}$, kanonikus relativisztikus UV spektráldimenzió $d_S^{\mathrm{UV}} = 4$, nulla spin-2 Weyl $C_{\mu\nu\rho\sigma}^2$ szellemmel), míg a nem propagáló, Einstein-keretbeli Gibbons--Hawking--Perry-féle konform kényszer $\Omega_E$ a Lorentz-féle történet-összegzésben a $|\nu|=1$ kauzális-szelet kobordizmus-kényszer által \cite{Olcsak2026JMP} gyógyítódik, amely megtiltja a babaúniverzum-lecsípődéseket, és a konform faktor divergenciáját a Faddeev--Popov-féle sajátidő-mérték Jacobi-faktorának eltüntetésével semlegesíti, a Kauzális Dinamikus Triangulációkhoz (CDT) hasonlóan \cite{DasguptaLoll2001,AmbjornJurkiewiczLoll2004}. A végtelen $\Lambda_{D_4}$ rácson a hőkernel-visszatérési valószínűség $P(\sigma) = \int_{\mathcal{B}_{D_4}}\frac{\mathrm{d}^4k}{|\mathcal{B}_{D_4}|}e^{-\sigma\widehat{C}_{D_4}(k)}$ a kontinuum spektráldimenzió-folyamot adja:
+\begin{equation}
+\begin{aligned}
+d_S(\sigma) &\equiv -2\frac{\mathrm{d}\ln P(\sigma)}{\mathrm{d}\ln\sigma} = 4 + \frac{\ell_*^2}{2\sigma} + \mathcal{O}(\sigma^{-2}), \\
+d_S(25\ell_*^2) &= 4{,}0203, \qquad d_S(100\ell_*^2) = 4{,}0050 \xrightarrow{\sigma\to\infty} 4{,}0000.
+\end{aligned}
+\label{eq:spectral-dimension}
+\end{equation}
 \end{enumerate}
 \end{theorem}
+
+\begin{proof}
+Minden link időeltolás, a $40$ Brillouin-zóna-zérus ($1$ darab $0$-nál, $12$ darab $\widehat{C}_{D_4}=8$-nál, $24$ darab $28/3$-nál, $3$ darab $32/3$-nál), a \eqref{eq:hawking-luttrell} egyenlet (a \texttt{SymPy} segédváltozó-eliminációval: $\chi = 6 k^2\Omega = R_E \implies S_E^{(2)} = -3 M_{\mathrm{Pl}}^2 k^2(1 + k^2/M_{\mathrm{inf}}^2)|\tilde{\Omega}|^2$), valamint a \eqref{eq:spectral-dimension} egyenlet 32 pontos, $\sinh$-klaszterezett Gauss--Legendre-kvadratúrái a \path{verify_paper27_continuum_lorentz_closure.py} fájlban kerülnek ellenőrzésre, és a \ref{fig:overlap-ds} ábrán kerülnek bemutatásra.
+\end{proof}
 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.99\textwidth]{../figures/fig2_overlap_doublers_and_spectral_dimension.pdf}
-\caption{\textbf{(a)} A 24-cellás Brillouin-zóna spektruma: a $D_{\mathrm{ov}}$ operátor mind a $39$ duplikátumot $2 M_*$-ra emeli. \textbf{(b)} A végtelen $\Lambda_{D_4}$ rács hőmag-spektrálisdimenziójának befutása a $d_S = 4.0000$ kontinuum-határértékbe.}
-\label{fig:overlap-hu}
+\caption{\textbf{(a)} Brillouin-zóna spektrum a $\Gamma(0) \to D_8 \to D_{28/3} \to D_{32/3} \to \Gamma(0)$ úton a 24-cellás $\Lambda_{D_4}$ rácson: míg a naiv $|S_{\mathrm{Dirac}}(k)|$ $39$ dublőrnél tűnik el, a $\mathrm{Pin}(W(F_4))$-kovariáns overlap operátor $|D_{\mathrm{ov}}(k)|$ mind a $39$ dublőrt $2 M_*$ szintre emeli, miközben a $\Gamma$ pontban megőriz egyetlen tömeg nélküli királis $\mathbf{16}_F$ módust. \textbf{(b)} A végtelen rács hőkernel spektráldimenziója $d_S(\sigma)$, amely a diszkrét UV plakett-rezsimből ($\sigma \ll \ell_*^2$) folyik a $4 + \ell_*^2/(2\sigma) \to 4{,}0000$ értékbe.}
+\label{fig:overlap-ds}
 \end{figure}
 
 % =============================================================================
-\section{Az IR direktor-szektor zérus-paraméteres Stueckelberg--Lorenz lezárása}
+\section{Az IR direktor szektor befagyasztott paraméterű Stueckelberg--Lorenz lezárása}
 \label{sec:director}
 % =============================================================================
 
-Az infravörös \texttt{COV-DIR+QUMOND} hatásban \cite{Olcsak2026CovDir} ($c_1 = -c_3 = c_{\mathrm{acc}}$, $c_4 = 0$) a mozgó megfigyelőkre vonatkozó Foster--Jacobson PPN-paraméterek ($\alpha_1^{\mathrm{PPN}} = -4 c_{\mathrm{acc}}$, $\alpha_2^{\mathrm{PPN}} = \frac{c_{\mathrm{acc}}[c_{\mathrm{acc}} - c_2(1 - 2 c_{\mathrm{acc}})]}{c_2(2 - c_{\mathrm{acc}})}$ \cite{FosterJacobson2006,OostMukohyamaWang2018}) felső korlátot, az inhomogén Rindler--FLRW háttéren fellépő Sturm--Liouville Schur-sajátérték,
+A véges csoportra vonatkozó eredmény nem igazolja az UV-kontinuum Lorentz-invarianciáját. Ettől függetlenül megvizsgáljuk a megadott infravörös
+\texttt{COV-DIR+QUMOND} direktor-benchmarkot \cite{Olcsak2026CovDir}:
+\begin{equation}
+\begin{aligned}
+\mathcal{S}_{\mathrm{grav}} = \int\mathrm{d}^4x\,\sqrt{-g}\,\Biggl[
+&\frac{M_{\mathrm{Pl}}^2}{2}\,R - \frac{M_{\mathrm{Pl}}^2 c_{\mathrm{acc}}}{4}\,F_{\mu\nu}F^{\mu\nu}
+- \frac{M_{\mathrm{Pl}}^2 c_2}{2}\,(\nabla_\mu A^\mu)^2 + \lambda\bigl(g^{\mu\nu}A_\mu A_\nu + 1\bigr) \\
+&- M_{\mathrm{Pl}}^2\Biggl(h^{\mu\nu}\partial_\mu\phi_N\partial_\nu\chi - \frac{1}{2}h^{\mu\nu}\partial_\mu\phi_N\partial_\nu\phi_N + \frac{(a_0^{\mathrm{KH}})^2}{c^4}\,V_{\mathrm{QUMOND}}(y)\Biggr)\Biggr],
+\end{aligned}
+\label{eq:covdir-action}
+\end{equation}
+ahol $F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu$, $h^{\mu\nu} = g^{\mu\nu} + A^\mu A^\nu$, és $y = \frac{c^4}{(a_0^{\mathrm{KH}})^2}h^{\mu\nu}\partial_\mu\phi_N\partial_\nu\phi_N = s^2$. Foster--Jacobson Einstein--Aether konvenciókban ($c_1 = -c_3 = c_{\mathrm{acc}}$ és $c_4 = 0$, tehát $c_{13} = c_1 + c_3 = 0$ és $c_{14} = c_1 + c_4 = c_{\mathrm{acc}}$) a tenzor- és vektormódusok fénysebességgel terjednek ($c_T^2 = c_V^2 = 1$), míg a spin-0 hullámsebesség és a Foster--Jacobson PPN preferált-rendszer paraméterek \cite{FosterJacobson2006,OostMukohyamaWang2018,Will2014}
+\begin{equation}
+\begin{aligned}
+c_S^2 &= \frac{c_2(2 - c_{\mathrm{acc}})}{c_{\mathrm{acc}}(3 c_2 + 2)}, \qquad
+\alpha_1^{\mathrm{PPN}} = -4\,c_{\mathrm{acc}}, \\
+\alpha_2^{\mathrm{PPN}} &= \frac{c_{\mathrm{acc}}\bigl[c_{\mathrm{acc}} - c_2(1 - 2 c_{\mathrm{acc}})\bigr]}{c_2(2 - c_{\mathrm{acc}})}, \qquad
+\frac{G_{\mathrm{cosmo}}}{G_N^{\mathrm{local}}} = \frac{1 - c_{\mathrm{acc}}/2}{1 + \frac{3}{2}c_2}.
+\end{aligned}
+\label{eq:ppn-formulas}
+\end{equation}
+
+A \eqref{eq:ppn-formulas} egyenlet egy éles \emph{kettős akadályt} tár fel:
+\begin{enumerate}[label=(\alph*),leftmargin=2.0em,itemsep=2pt]
+\item \emph{Felső PPN preferált-rendszer korlát:} Ha $c_{\mathrm{acc}}$-t közvetlenül azonosítjuk az újraskálázatlan, $\mathcal{O}(1)$ pregeometriai gyökkel, $K_B^{\mathrm{eff}} = 1{,}3508$ (ahol $c_2 = 10^{-8}$), akkor $\alpha_1^{\mathrm{PPN}} = -5{,}403$ és $\alpha_2^{\mathrm{PPN}} = +2{,}81\times 10^8$ adódik, ami sérti a lézeres holdtávolság-mérési / kettős pulzár korlátokat ($|\alpha_1^{\mathrm{PPN}}| < 4\times 10^{-5}$, $|\alpha_2^{\mathrm{PPN}}| < 2\times 10^{-9}$ \cite{Will2014,OostMukohyamaWang2018}), miközben $c_{\mathrm{acc}}(s)$ térbeli variálhatóvá tétele tiltott, mivel $G_N^{\mathrm{local}} = G_{\mathrm{bare}}/(1 - c_{\mathrm{acc}}/2)$ $3{,}08$-szeres eltolódást okozna Newton-állandójában a galaxisok és a Naprendszer között.
+\item \emph{Alsó inhomogén Sturm--Liouville szellem-küszöb:} Fordítva, $c_{\mathrm{acc}}$ sem tehető tetszőlegesen kicsivé! Mivel a QUMOND projektor $h^{\mu\nu}$ a \eqref{eq:covdir-action} egyenletben újraskálázatlan $M_{\mathrm{Pl}}^2$ előtagot hordoz, a $h^{0z}\dot{\chi}\partial_z\bar{\phi}_N$ parciális integrálása egy inhomogén Rindler--FLRW háttéren $N_{\mathrm{bg}}(z) = e^{\kappa z}$ ($\varepsilon_{\mathrm{rel}} \equiv \bar{g}_N/(c^2 k_{\mathrm{phys}})$) eltolja a normalizált Schur-komplemens direktor kinetikus sajátértéket a következőre:
 \begin{equation}
 \frac{K_{\alpha\alpha}^{\mathrm{nonpert}}}{M_{\mathrm{Pl}}^2 a k^2}
-= \frac{2 c_{\mathrm{acc}}}{2 - c_{\mathrm{acc}}} + 2\,\varepsilon_{\mathrm{rel}}^2\cos^2\theta\,\bigl[\mu(s_{N,b},\theta) - 1\bigr] + \mathcal{O}(c_{\mathrm{acc}}\varepsilon_{\mathrm{rel}}^2, \varepsilon_{\mathrm{rel}}^4) > 0,
+= \frac{2 c_{\mathrm{acc}}}{2 - c_{\mathrm{acc}}} + 2\,\varepsilon_{\mathrm{rel}}^2\cos^2\theta\,\bigl[\mu(s_{N,b},\theta) - 1\bigr] + \mathcal{O}(c_{\mathrm{acc}}\varepsilon_{\mathrm{rel}}^2, \varepsilon_{\mathrm{rel}}^4),
+\label{eq:sl-eigenvalue}
 \end{equation}
-pedig alsó korlátot ($f_{\mathrm{dir}} > 1.1\times 10^{13}\;\mathrm{GeV}$ X-COP halmazokon) szab az $s_{N,b} = 2.961$ ($\min\lambda_\parallel = 0.9411 < 1$) átmeneti héjon!
+ahol $\mu(s_N,\theta) = \lambda_\parallel(s_N)\cos^2\theta + F_{\mathrm{OD}}^2(s_N)\sin^2\theta$. A $s_{N,b} = 2{,}961$ átmeneti héjon, ahol $\lambda_\parallel(s_N) = \mathrm{d}[s_N F_{\mathrm{OD}}^2]/\mathrm{d}s_N$ eléri minimumát, $\min\lambda_\parallel = 0{,}9411 < 1$, a héjon belülre eső módusok ($k_{\mathrm{phys}} \ge 1/r(s_{N,b}) \implies \varepsilon_{\mathrm{rel}}^{\max} = \sqrt{G M_b s_{N,b} a_0^{\mathrm{KH}}}/c^2$) $K_{\alpha\alpha}^{\mathrm{nonpert}} < 0$-t fejlesztenek ki, hacsak $c_{\mathrm{acc}} > (\varepsilon_{\mathrm{rel}}^{\max})^2(1 - \min\lambda_\parallel)$ nem teljesül, ami megköveteli, hogy $f_{\mathrm{dir}} \equiv \sqrt{c_{\mathrm{acc}}}\,M_{\mathrm{Pl}} > 1{,}1\times 10^{13}\;\mathrm{GeV}$ legyen az X-COP galaxishalmazok esetén ($M_b \simeq 3\times 10^{13}\,M_\odot$, illetve $> 2{,}9\times 10^{13}\;\mathrm{GeV}$ egészen a $M_b = 2\times 10^{14}\,M_\odot$ extrém esetig).
+\end{enumerate}
 
-\begin{theorem}[Zérus szabad paraméteres Stueckelberg--Lorenz Bumblebee lezárás]
+\begin{theorem}[Nulla-szabadparaméteres Stueckelberg--Lorenz Bumblebee Direktor Lezárás]
 \label{thm:director-closure}
-A kanonikus $V_\mu \equiv f_{\mathrm{dir}} A_\mu$ Bumblebee vektormező skáláját szabad paraméter nélkül ($k_{\mathrm{dark}} = 0$) a Starobinsky-skalaron tömegéhez zárva ($f_{\mathrm{dir}} \equiv M_{\mathrm{inf}} = 3.1959\times 10^{13}\;\mathrm{GeV}$) a kovariáns Stueckelberg--Lorenz metszeten:
+Legyen $V_\mu \equiv f_{\mathrm{dir}} A_\mu$ a kanonikus, 1-es tömegdimenziójú bumblebee vektortér, mexikói-kalap potenciállal $\frac{\lambda_{\mathrm{dir}}}{4}(V_\mu V^\mu + f_{\mathrm{dir}}^2)^2$ \cite{BluhmKostelecky2005} és kovariáns Lorenz-mértékrögzítő kinetikus taggal $-\frac{1}{4}\mathcal{V}_{\mu\nu}\mathcal{V}^{\mu\nu} - \frac{\xi_{\mathrm{SL}}}{2}(\nabla_\mu V^\mu)^2$, zéró új paraméterrel ($k_{\mathrm{dark}} = 0$) összekapcsolva a Starobinsky-féle szkalaron skálával $f_{\mathrm{dir}} \equiv M_{\mathrm{inf}} = 3{,}1959\times 10^{13}\;\mathrm{GeV}$ és $\xi_{\mathrm{SL}} = (1 - 2 c_{\mathrm{acc}})^{-1}$:
 \begin{equation}
-c_{\mathrm{acc}} \equiv \left(\frac{M_{\mathrm{inf}}}{M_{\mathrm{Pl}}}\right)^{\!2} = \mathbf{1.7222\times 10^{-10}}, \qquad
-c_2 \equiv \frac{c_{\mathrm{acc}}}{1 - 2 c_{\mathrm{acc}}} = \mathbf{1.7222\times 10^{-10}},
+c_{\mathrm{acc}} \equiv \left(\frac{M_{\mathrm{inf}}}{M_{\mathrm{Pl}}}\right)^{\!2} = \mathbf{1{,}7222\times 10^{-10}}, \qquad
+c_2 \equiv \frac{c_{\mathrm{acc}}}{1 - 2 c_{\mathrm{acc}}} = \mathbf{1{,}7222\times 10^{-10}}.
+\label{eq:stueckelberg-lorenz-lock}
 \end{equation}
-egyszerre teljesül: (i) $c_T^2 = c_V^2 = c_S^2 \equiv 1$ és azonosan zérus UHECR Cserenkov-sugárzás ($\Delta E_{\mathrm{Cherenkov}} \equiv 0$; megjegyezzük, hogy $c_S < 1$ esetén is az izotróp newtoni mértékbeli $h_{ij}T^{ij} = -2\Phi E_p v_p^2$ kontrakció az egzakt Elliott--Moore--Stoica pólusmaradékot \cite{ElliottMooreStoica2005} adja); (ii) $\alpha_2^{\mathrm{PPN}} \equiv 0$, $\alpha_1^{\mathrm{PPN}} = -6.89\times 10^{-10} \ll 4\times 10^{-5}$, $|\Delta G_{\mathrm{cosmo}}/G_N| = 3.44\times 10^{-10}$ és $|\Delta c_{\mathrm{SM}}^{\text{1-loop}}| \le c_{\mathrm{acc}}^2/(16\pi^2) = 1.88\times 10^{-22}$; valamint (iii) szigorúan pozitív $K_{\alpha\alpha}^{\mathrm{nonpert}}/(M_{\mathrm{Pl}}^2 a k^2) > 0$ a Földön ($+1.722\times 10^{-10}$), a Napon ($+1.722\times 10^{-10}$), a SPARC korongokon ($+1.722\times 10^{-10}$), az X-COP galaxishalmazok magjában ($+1.567\times 10^{-10}$) és extrém $2\times 10^{14}\,M_\odot$ barionos magokban ($+6.904\times 10^{-11} > 0$), miközben a nyomásmentes kozmikus por ($\Omega_{A,\mathrm{eff}}/\Omega_b = 5.3681$, $w=0$) a kétcsatornás KMS/Madelung-kondenzátum szektorban helyezkedik el (\ref{tab:liv-hu}.\ táblázat és \ref{fig:sl-hu}.\ ábra).
+Ekkor:
+\begin{enumerate}[label=(\roman*),leftmargin=1.9em,itemsep=2pt]
+\item \textbf{Pontosan fénysebességű hullámkúp és azonosan zérus Cserenkov-veszteség:} A $c_2 = c_{\mathrm{acc}}/(1 - 2 c_{\mathrm{acc}})$ behelyettesítésével a \eqref{eq:ppn-formulas} egyenletbe $c_T^2 = c_V^2 = c_S^2 \equiv 1$ adódik azonosan, a $c_{\mathrm{acc}}$ minden rendjében, így semmilyen tömeges vagy tömeg nélküli részecske ($v_p \le 1$) nem lépi át a Cserenkov-küszöböt, és az UHECR gravitációs Cserenkov-sugárzás azonosan eltűnik, $(\Delta E/E_p)_{\mathrm{Cherenkov}} \equiv 0$.
+\item \textbf{Az $\alpha_2^{\mathrm{PPN}}$ pontos eltűnése és az összes PPN-, BBN- és 1-hurok-korlát teljesülése:} A \eqref{eq:stueckelberg-lorenz-lock} egyenlet mentén $\alpha_2^{\mathrm{PPN}} \equiv 0$ azonosan, míg
+\begin{equation}
+\begin{aligned}
+\alpha_1^{\mathrm{PPN}} &= -4 c_{\mathrm{acc}} = \mathbf{-6{,}89\times 10^{-10}}, \qquad
+\left|\frac{G_{\mathrm{cosmo}}}{G_N^{\mathrm{local}}} - 1\right| = 2 c_{\mathrm{acc}} = \mathbf{3{,}44\times 10^{-10}}, \\
+\bigl|\Delta c_{\mathrm{SM}}^{\text{1-loop}}\bigr| &\le \frac{c_{\mathrm{acc}}^2}{16\pi^2} = \mathbf{1{,}88\times 10^{-22}},
+\end{aligned}
+\label{eq:ppn-loop-results}
+\end{equation}
+ahol a graviton--direktor kicserélődés által indukált egyhurkos SM fénykúp-eltolódás (a tree-szintű effektív csúcsból $\Delta\mathcal{L}_{\mathrm{eff}}(T) = -\frac{c_{\mathrm{acc}}}{4 M_{\mathrm{Pl}}^2(2 - c_{\mathrm{acc}})}\allowbreak\frac{(T^{00} + T^i{}_i)^2}{k_\alpha k^\alpha}$) a bumblebee radiális Higgs-küszöb $m_r = \sqrt{\lambda_{\mathrm{dir}}}\,f_{\mathrm{dir}} \le f_{\mathrm{dir}}$ felett levágásra kerül, ahol az $\mathrm{SO}^+(1,3)$ szimmetria helyreáll.
+\item \textbf{Szigorú inhomogén Sturm--Liouville-pozitivitás minden asztrofizikai héjon:} A pontos szimbolikus 4D Rindler--FLRW Schur-sajátérték $K_{\alpha\alpha}^{\mathrm{nonpert}}/(M_{\mathrm{Pl}}^2 a k^2)$ kiértékelése minden $\theta \in [0,\pi]$ szög mentén, a legrosszabb esetet jelentő $s_{N,b} = 2{,}961$ héjon, szigorúan pozitív kinetikus merevséget ad a Föld ($+1{,}722\times 10^{-10}$), a Nap ($+1{,}722\times 10^{-10}$), a SPARC korongok ($M_b = 10^{11}\,M_\odot$: $+1{,}722\times 10^{-10}$), az X-COP galaxishalmaz-magok ($M_b = 3\times 10^{13}\,M_\odot$: $+1{,}567\times 10^{-10}$), valamint az extrém $M_b = 2\times 10^{14}\,M_\odot$ barionikus magok ($+6{,}904\times 10^{-11} > 0$) esetében, míg a rekombináció előtti és a halmazbeli hideg por ($\Omega_{A,\mathrm{eff}}/\Omega_b = (213\sqrt{3}-20)/65 = 5{,}3681$, $w = 0$) a kétcsatornás KMS-horizont / Madelung-kondenzátum szektorban helyezkedik el, nem pedig a lineáris relativisztikus $A_\mu$ fononok körében, így az összes statikus QUMOND-, lencsézési, óra- és $z_{\mathrm{dip}} = 0{,}6316$ predikció invariáns marad.
+\end{enumerate}
 \end{theorem}
+
+\begin{remark}[Izotrop Newtoni-mértékű Cserenkov-maradék]
+Még a fénysebességű helytől ($c_S^2 = 1$) távol is (pl. ha $c_S < 1$, úgy, hogy $\omega = k v_p\cos\theta = c_S k$ esetén $\cos\theta = c_S/v_p < 1$), az izotrop Newtoni-mértékű térbeli perturbáció $h_{ij} = -2\Phi\delta_{ij}$ kontrahálása $T^{ij} = E_p v_p^i v_p^j$-vel $h_{ij}T^{ij} = -2\Phi E_p v_p^2$-t ad (ami a teljes $v_p^2$ sebességtől függ, nem pedig $v_p^2\cos^2\theta$-tól), reprodukálva az Elliott--Moore--Stoica-féle pólusmaradékot $-\frac{c_2(v_p^2 + 1)^2}{2 M_{\mathrm{Pl}}^2(3 c_2 + 2)}$ \cite{ElliottMooreStoica2005}. A \eqref{eq:stueckelberg-lorenz-lock} egyenleten $c_S \equiv 1$ a Cserenkov-fázisteret azonosan zérusra zárja.
+\end{remark}
 
 \begin{table}[!htbp]
 \centering
-\caption{Összefoglaló UV és IR Lorentz-invariancia és PPN mérlegtábla ($M_* = 1.4060\times 10^{18}\;\mathrm{GeV}$, $f_{\mathrm{dir}} \equiv M_{\mathrm{inf}} = 3.1959\times 10^{13}\;\mathrm{GeV}$, $k_{\mathrm{dark}} = 0$).}
-\label{tab:liv-hu}
+\caption{Multi-messenger UV és IR Lorentz-invariancia és PPN mérleg rögzített $M_* = 1{,}4060\times 10^{18}\;\mathrm{GeV}$ és $f_{\mathrm{dir}} \equiv M_{\mathrm{inf}} = 3{,}1959\times 10^{13}\;\mathrm{GeV}$ mellett ($k_{\mathrm{dark}} = 0$).}
+\label{tab:liv-ppn-ledger}
 \vspace{0.35em}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
-\renewcommand{\arraystretch}{1.15}
+\renewcommand{\arraystretch}{1.16}
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X c c}
 \toprule
-\textbf{Megfigyelhető / Konzisztenciakapu} & \textbf{Kísérleti korlát / Feltétel} & \textbf{Előrejelzés ($k_{\mathrm{dark}}=0$)} & \textbf{Tartalék} \\
+\textbf{Megfigyelhető mennyiség / Konzisztenciakapu} & \textbf{Kísérleti korlát / Kritérium} & \textbf{Predikció ($k_{\mathrm{dark}}=0$)} & \textbf{Margó} \\
 \midrule
-SM 1-hurkos $c_{\mu\nu}$ & $|\Delta c_{ij}/c| < 10^{-15}\text{--}10^{-22}$ \cite{KosteleckyMewes2002} & $\mathbf{0}$ (UV) / $\mathbf{\le 1.88\times 10^{-22}}$ (IR) & $\mathrm{Pin}(W(F_4))$ pajzs \\
-Foton $(k_F)_{\mu\nu\rho\sigma}$ ($19$ komp.) & $< 10^{-32}$ (polarimetria \cite{KosteleckyMewes2002}) & $\mathbf{0}$ azonosan ($r=4$) & $\mathrm{Inv}_{W(F_4)}=\mathrm{Inv}_{O(4)}$ \\
-LHAASO GRB~221009A ($18\;\mathrm{TeV}$) & $E_{\mathrm{QG},1} \ge 10\,E_{\mathrm{Pl}}$ ($\Delta t \lesssim 1\;\mathrm{s}$) \cite{LHAASO2024LIV} & $n=1,2,3:\,\mathbf{0}$;\; $n=4:\,6.0\times 10^{-39}\;\mathrm{s}$ & $> 10^{38}\times$ \\
-Pierre Auger UHECR ($10^{20}\;\mathrm{eV}$) & $|\delta c/c| \lesssim 10^{-22}$ \cite{ElliottMooreStoica2005} & $d=8:\,6.40\times 10^{-29}$;\; Cserenkov $\equiv \mathbf{0}$ & $c_T=c_V=c_S=1$ \\
-PPN $\alpha_1^{\mathrm{PPN}}, \alpha_2^{\mathrm{PPN}}$ & $|\alpha_1| < 4\times 10^{-5}$, $|\alpha_2| < 2\times 10^{-9}$ \cite{Will2014} & $\alpha_1 = \mathbf{-6.89\times 10^{-10}}$,\; $\alpha_2 \equiv \mathbf{0}$ & $5.8\times 10^4\times$ / Egzakt \\
-Kozmológiai gravitáció $G_{\mathrm{cosmo}}/G_N$ & $|\Delta G/G_N| < 10^{-2}$ (BBN / CMB) & $\mathbf{3.44\times 10^{-10}}$ & $2.9\times 10^7\times$ \\
-Inhomogén SL $K_{\alpha\alpha}^{\mathrm{nonpert}}$ & $> 0$ (Föld, Nap, SPARC, X-COP) & $\mathbf{+1.57\times 10^{-10}} > 0$ (X-COP mag) & Szellemmentes \\
+SM 1-hurok $c_{\mu\nu}$ & $|\Delta c_{ij}/c| < 10^{-15}\text{--}10^{-22}$ \cite{KosteleckyMewes2002,Liberati2013} & Nyomtalan invariáns másodrendű tenzor-együttható hiányzik a szimmetriamegőrző szektorban & Véges rangú szelekció; nem teljes hurokszámítás \\
+Foton $(k_F)_{\mu\nu\rho\sigma}$ ($19$ komp.) & $< 10^{-32}$ (spektropolarimetria \cite{KosteleckyMewes2002}) & $\mathbf{0}$ azonosan ($r=4$) & Pontos $\mathrm{Inv}_{W(F_4)}=\mathrm{Inv}_{O(4)}$ \\
+LHAASO GRB~221009A ($18\;\mathrm{TeV}$) & $E_{\mathrm{QG},1} \ge 10\,E_{\mathrm{Pl}}$ ($\Delta t \lesssim 1\;\mathrm{s}$) \cite{LHAASO2024LIV} & $n=1,2,3:\,\mathbf{0}$;\; $n=4:\,6{,}0\times 10^{-39}\;\mathrm{s}$ & $> 10^{38}\times$ biztonságos \\
+Pierre Auger UHECR ($10^{20}\;\mathrm{eV}$) & $|\delta c/c| \lesssim 10^{-22}$ \cite{ElliottMooreStoica2005} & $d=8:\,6{,}40\times 10^{-29}$;\; Cserenkov $\equiv \mathbf{0}$ & Pontos $c_T=c_V=c_S=1$ \\
+PPN preferált vonatkoztatási rendszer $\alpha_1^{\mathrm{PPN}}, \alpha_2^{\mathrm{PPN}}$ & $|\alpha_1| < 4\times 10^{-5}$, $|\alpha_2| < 2\times 10^{-9}$ \cite{Will2014} & $\alpha_1 = \mathbf{-6{,}89\times 10^{-10}}$,\; $\alpha_2 \equiv \mathbf{0}$ & $5{,}8\times 10^4\times$ / Pontos \\
+Kozmológiai gravitáció $G_{\mathrm{cosmo}}/G_N$ & $|\Delta G/G_N| < 10^{-2}$ (BBN / CMB) & $\mathbf{3{,}44\times 10^{-10}}$ & $2{,}9\times 10^7\times$ biztonságos \\
+Inhomogén SL $K_{\alpha\alpha}^{\mathrm{nonpert}}$ & $> 0$ (Föld, Nap, SPARC, X-COP) & $\mathbf{+1{,}57\times 10^{-10}} > 0$ (X-COP mag) & Mindenhol szellemmentes \\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -213,16 +427,30 @@ Inhomogén SL $K_{\alpha\alpha}^{\mathrm{nonpert}}$ & $> 0$ (Föld, Nap, SPARC, 
 \begin{figure}[!htbp]
 \centering
 \includegraphics[width=0.99\textwidth]{../figures/fig3_stueckelberg_lorenz_PPN_and_SL_stability.pdf}
-\caption{\textbf{(a)} A PPN felső korlát és az inhomogén Sturm--Liouville alsó korlát által kijelölt $[1.1\times 10^{13}, 7.7\times 10^{15}]\;\mathrm{GeV}$ tartomány és a paramétermentes $f_{\mathrm{dir}} \equiv M_{\mathrm{inf}}$ rögzítés. \textbf{(b)} A $K_{\alpha\alpha}^{\mathrm{nonpert}}(\theta)/(M_{\mathrm{Pl}}^2 a k^2)$ szögprofilja az $s_{N,b} = 2.961$ héjon.}
-\label{fig:sl-hu}
+\caption{\textbf{(a)} Megengedett bumblebee direktorskála-ablak $f_{\mathrm{dir}} \in [1{,}1\times 10^{13}, 7{,}7\times 10^{15}]\;\mathrm{GeV}$, melyet felülről a PPN $|\alpha_1^{\mathrm{PPN}}| < 4\times 10^{-5}$ ($\alpha_2^{\mathrm{PPN}} \equiv 0$), alulról pedig az inhomogén Sturm--Liouville-féle szellemmentességi feltétel $K_{\alpha\alpha}^{\mathrm{nonpert}} > 0$ korlátoz az X-COP galaxishalmaz-héjakon, kijelölve a paraméterfüggetlen rögzítést $f_{\mathrm{dir}} \equiv M_{\mathrm{inf}} = 3{,}20\times 10^{13}\;\mathrm{GeV}$. \textbf{(b)} Szögfüggő kinetikus profil $K_{\alpha\alpha}^{\mathrm{nonpert}}(\theta)/(M_{\mathrm{Pl}}^2 a k^2)$ a legrosszabb esetet jelentő $s_{N,b} = 2{,}961$ héjon, a Földtől az extrém $2\times 10^{14}\,M_\odot$ halmazokig.}
+\label{fig:sl-window}
 \end{figure}
 
 % =============================================================================
-\section{Összegzés és nyitott nem-perturbatív határok}
+\section{Megvitatás és az őszinte nem-perturbatív hatókör-korlátok}
 \label{sec:discussion}
 % =============================================================================
 
-Jelen munkában minden perturbatív hurokrendre és effektív mezőelméleti skálára lezártuk a $K_4 \to 2T \to \Lambda_{F_4} \cong \Lambda_{D_4}$ 4D Lorentz-invariáns kontinuum-limeszt és az infravörös Stueckelberg--Lorenz PPN-stabilitást. Nyitott konstruktív nem-perturbatív feladat marad: (i) fluktuáló 4D Lorentz-geometriák teljes Monte Carlo CDT / Regge szimulációja az $|\nu|=1$ + Starobinsky $+R^2/(6 M_{\mathrm{inf}}^2)$ súlyozással \cite{AmbjornJurkiewiczLoll2004}, valamint (ii) a nem-Abel-féle királis $\mathrm{Spin}(10)$ Domain-Wall/Overlap fermionmérték konstruktív pálya-integrál létezési bizonyítása Lüscher Abel-féle konstrukcióján túl \cite{Luscher1998}. Minden szimbolikus és numerikus eredményt determinisztikusan reprodukál a \path{scripts/verify_paper27_continuum_lorentz_closure.py} szkript.
+A véges invariáns-tér azonosság független a felsorolt átfedési és direktor-referenciaértékektől. Sem a referenciaértékek, sem az azonosság-konstrukció nem épít kölcsönható kontinuum Schwinger-függvényeket vagy infravörös gravitációs határesetet.
+\begin{enumerate}[label=(\arabic*),leftmargin=2.0em,itemsep=2pt]
+\item \textbf{Véges pontcsoportok összehasonlítása:} A bemutatott alacsonyabb rangú invariáns terek az e kritérium szempontjából tesztelt merev alternatívákkal szemben a 24-cellát részesítik előnyben. A kritérium önmagában nem jelöl ki sem fizikai rácsot, sem mérték/anyag-mértéket, sem annak kontinuum határesetét.
+\item \textbf{A PPN és a Sturm--Liouville-feltétel egyidejű feloldása:} A kanonikus bumblebee direktorskála rögzítése a Starobinsky-féle szkalaron tömegéhez $f_{\mathrm{dir}} \equiv M_{\mathrm{inf}}$ a Stueckelberg--Lorenz-ponton $c_2 = c_{\mathrm{acc}}/(1 - 2 c_{\mathrm{acc}})$ pontosan beleesik a PPN preferáltkeret-tesztek és a galaxishalmaz Sturm--Liouville-pozitivitás által együttesen megkövetelt szűk $[1{,}1\times 10^{13}, 7{,}7\times 10^{15}]\;\mathrm{GeV}$ ablakba (\ref{fig:sl-window}. ábra).
+\item \textbf{Nyitott kontinuum- és mértékkérdések:} A kölcsönható
+operátor-osztályozást és a kontinuum határesetet nem bizonyítottuk.
+Különösen, sem a véges csoport azonosságai, sem a skalár
+reflexiós tétel nem konstruál pozitív, nem-Abeli királis
+$\mathrm{Spin}(10)$ mérték--fermion mértéket, sem fluktuáló gravitációs
+rácselméletet. Az anomáliaeltűnés önmagában nem szolgáltat ilyen
+konstrukciót.
+\end{enumerate}
+
+\paragraph{Adat- és kódelérhetőség.}
+Minden szimbolikus (\texttt{SymPy}) és numerikus (\texttt{NumPy}/\texttt{SciPy}) bizonyítás, az 1152 elemű $\mathrm{Pin}(W(F_4))$ átfedési ellenőrzések, a 32 pontos Gauss--Legendre spektráldimenzió-kvadratúrák, valamint a Sturm--Liouville PPN kiértékelések determinisztikusan reprodukálhatók a \path{scripts/verify_paper27_continuum_lorentz_closure.py} és a \path{scripts/generate_paper27_figures.py} segítségével.
 
 \begin{thebibliography}{99}
 \raggedright
@@ -232,7 +460,7 @@ Jelen munkában minden perturbatív hurokrendre és effektív mezőelméleti sk�
 S.~Liberati, ``Tests of Lorentz invariance: a 2013 update,'' \emph{Class.\ Quantum Grav.} \textbf{30}, 133001 (2013).
 
 \bibitem{KosteleckyMewes2002}
-V.~A.~Kosteleck\'y és M.~Mewes, ``Signals for Lorentz violation in electrodynamics,'' \emph{Phys.\ Rev.\ D} \textbf{66}, 056005 (2002).
+V.~A.~Kosteleck\'y and M.~Mewes, ``Signals for Lorentz violation in electrodynamics,'' \emph{Phys.\ Rev.\ D} \textbf{66}, 056005 (2002).
 
 \bibitem{Addazi2022}
 A.~Addazi \emph{et al.}, ``Quantum gravity phenomenology at the dawn of the multi-messenger era---A review,'' \emph{Prog.\ Part.\ Nucl.\ Phys.} \textbf{125}, 103948 (2022).
@@ -240,47 +468,56 @@ A.~Addazi \emph{et al.}, ``Quantum gravity phenomenology at the dawn of the mult
 \bibitem{LHAASO2024LIV}
 Z.~Cao \emph{et al.} (LHAASO Collaboration), ``Stringent Tests of Lorentz Invariance Violation from LHAASO Observations of GRB 221009A,'' \emph{Phys.\ Rev.\ Lett.} \textbf{133}, 071501 (2024).
 
+\bibitem{Abdo2009GRB090510}
+A.~A.~Abdo \emph{et al.} (Fermi-LAT and Fermi-GBM Collaborations), ``A limit on the variation of the speed of light arising from quantum gravity effects,'' \emph{Nature} \textbf{462}, 331 (2009).
+
 \bibitem{ElliottMooreStoica2005}
-J.~W.~Elliott, G.~D.~Moore és H.~Stoica, ``Constraining the new aether: Gravitational Cherenkov radiation,'' \emph{JHEP} \textbf{08}, 066 (2005).
+J.~W.~Elliott, G.~D.~Moore, and H.~Stoica, ``Constraining the new aether: Gravitational Cherenkov radiation,'' \emph{JHEP} \textbf{08}, 066 (2005).
 
 \bibitem{CPSUV2004}
-J.~Collins, A.~Perez, D.~Sudarsky, L.~Urrutia és H.~Vucetich, ``Lorentz invariance and quantum gravity: an additional fine-tuning problem?,'' \emph{Phys.\ Rev.\ Lett.} \textbf{93}, 191301 (2004).
+J.~Collins, A.~Perez, D.~Sudarsky, L.~Urrutia, and H.~Vucetich, ``Lorentz invariance and quantum gravity: an additional fine-tuning problem?,'' \emph{Phys.\ Rev.\ Lett.} \textbf{93}, 191301 (2004).
 
 \bibitem{Polchinski2012}
 J.~Polchinski, ``Comment on [arXiv:1106.1417] `Small Lorentz violations in quantum gravity: do they lead to unacceptably large effects?','' \emph{Class.\ Quantum Grav.} \textbf{29}, 088001 (2012).
 
+\bibitem{Olcsak2026Zenodo}
+J.~Olcsak, \emph{Tau Core Minimal Spine Verification Bundle and Master Collection}, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.24305022}{doi:10.5281/zenodo.24305022}.
+
 \bibitem{Olcsak2026JMP}
-J.~Olcsak, ``Discrete $K_4$ Simplicial-Clifford Pregeometry, $|\nu|=1$ Causal Cobordism, and Uhlmann--Petz Horizon Readout,'' társtanulmány (2026).
+J.~Olcsak, ``Discrete $K_4$ Simplicial-Clifford Pregeometry, $|\nu|=1$ Causal Cobordism, and Uhlmann--Petz Horizon Readout,'' companion manuscript (2026).
 
 \bibitem{Olcsak2026CovDir}
-J.~Olcsak, ``Covariant Director--QUMOND Effective Field Theory: Frobenius Holonomy Dichotomy, Interval-Certified Sturm--Liouville Stability, and Observational Tests,'' társtanulmány (2026).
+J.~Olcsak, ``Covariant Director--QUMOND Effective Field Theory: Frobenius Holonomy Dichotomy, Interval-Certified Sturm--Liouville Stability, and Observational Tests,'' companion manuscript (2026).
+
+\bibitem{Olcsak2026Paper23}
+J.~Olcsak, ``Apparent-Horizon Void-Clock Optical Drift and the $z_{\mathrm{dip}} = 0.6316$ Galactic Inflection Test,'' submitted to \emph{Phys.\ Rev.\ D}, Zenodo \href{https://doi.org/10.5281/zenodo.24372826}{doi:10.5281/zenodo.24372826} (2026).
 
 \bibitem{Olcsak2026Paper24}
-J.~Olcsak, ``Starobinsky $R + R^2/(6 M_{\mathrm{inf}}^2)$ Inflation, Right-Handed Seesaw Threshold, and Non-Thermal Scalaron Leptogenesis Across a Tetrahedral Unification Spine,'' társtanulmány (2026).
+J.~Olcsak, ``Starobinsky $R + R^2/(6 M_{\mathrm{inf}}^2)$ Inflation, Right-Handed Seesaw Threshold, and Non-Thermal Scalaron Leptogenesis Across a Tetrahedral Unification Spine,'' companion manuscript (2026).
 
 \bibitem{Olcsak2026Paper25}
-J.~Olcsak, ``Charged-Fermion Mass Hierarchies and Two-Loop CKM Renormalization Closure in $D$-Parity-Broken $\mathrm{Spin}(10) \to \mathrm{Pati\text{--}Salam} \to \mathrm{SM}$,'' társtanulmány (2026).
+J.~Olcsak, ``Charged-Fermion Mass Hierarchies and Two-Loop CKM Renormalization Closure in $D$-Parity-Broken $\mathrm{Spin}(10) \to \mathrm{Pati\text{--}Salam} \to \mathrm{SM}$,'' companion manuscript (2026).
 
 \bibitem{Olcsak2026Paper26}
-J.~Olcsak, ``Strong $CP$ Closure Across a Tetrahedral $\mathrm{Spin}(10) \to \mathrm{Pati\text{--}Salam} \to \mathrm{SM}$ and Starobinsky Inflationary Spine,'' társtanulmány (2026).
+J.~Olcsak, ``Strong $CP$ Closure Across a Tetrahedral $\mathrm{Spin}(10) \to \mathrm{Pati\text{--}Salam} \to \mathrm{SM}$ and Starobinsky Inflationary Spine,'' companion manuscript (2026).
 
 \bibitem{Will2014}
 C.~M.~Will, ``The Confrontation between General Relativity and Experiment,'' \emph{Living Rev.\ Relativ.} \textbf{17}, 4 (2014).
 
 \bibitem{FosterJacobson2006}
-B.~Z.~Foster és T.~Jacobson, ``Post-Newtonian parameters and constraints on Einstein-aether theory,'' \emph{Phys.\ Rev.\ D} \textbf{73}, 064015 (2006).
+B.~Z.~Foster and T.~Jacobson, ``Post-Newtonian parameters and constraints on Einstein-aether theory,'' \emph{Phys.\ Rev.\ D} \textbf{73}, 064015 (2006).
 
 \bibitem{OostMukohyamaWang2018}
-J.~Oost, S.~Mukohyama és A.~Wang, ``Constraints on Einstein-aether theory after GW170817,'' \emph{Phys.\ Rev.\ D} \textbf{97}, 124023 (2018).
+J.~Oost, S.~Mukohyama, and A.~Wang, ``Constraints on Einstein-aether theory after GW170817,'' \emph{Phys.\ Rev.\ D} \textbf{97}, 124023 (2018).
 
 \bibitem{Celmaster1982}
 W.~Celmaster, ``Gauge theories on the body-centered hypercubic lattice,'' \emph{Phys.\ Rev.\ D} \textbf{26}, 2955 (1982).
 
 \bibitem{BhanotBitarHellerNeuberger1990}
-G.~Bhanot, K.~Bitar, U.~M.~Heller és H.~Neuberger, ``$\phi^4$ on $F_4$: Analytical results,'' \emph{Nucl.\ Phys.\ B} \textbf{343}, 467 (1990).
+G.~Bhanot, K.~Bitar, U.~M.~Heller, and H.~Neuberger, ``$\phi^4$ on $F_4$: Analytical results,'' \emph{Nucl.\ Phys.\ B} \textbf{343}, 467 (1990).
 
 \bibitem{BhanotBitarHellerNeuberger1991}
-G.~Bhanot, K.~Bitar, U.~M.~Heller és H.~Neuberger, ``$\varphi^4$ on $F_4$: Numerical results,'' \emph{Nucl.\ Phys.\ B} \textbf{353}, 551 (1991).
+G.~Bhanot, K.~Bitar, U.~M.~Heller, and H.~Neuberger, ``$\varphi^4$ on $F_4$: Numerical results,'' \emph{Nucl.\ Phys.\ B} \textbf{353}, 551 (1991).
 
 \bibitem{Neuberger1998}
 H.~Neuberger, ``Exactly massless quarks on the lattice,'' \emph{Phys.\ Lett.\ B} \textbf{417}, 141 (1998).
@@ -289,28 +526,34 @@ H.~Neuberger, ``Exactly massless quarks on the lattice,'' \emph{Phys.\ Lett.\ B}
 M.~L\"uscher, ``Exact chiral symmetry on the lattice and the Ginsparg--Wilson relation,'' \emph{Phys.\ Lett.\ B} \textbf{428}, 342 (1998).
 
 \bibitem{JacobPiran2008}
-U.~Jacob és T.~Piran, ``Lorentz-violation-induced arrival delays of cosmological particles,'' \emph{JCAP} \textbf{01}, 031 (2008).
+U.~Jacob and T.~Piran, ``Lorentz-violation-induced arrival delays of cosmological particles,'' \emph{JCAP} \textbf{01}, 031 (2008).
+
+\bibitem{OsterwalderSchrader1973}
+K.~Osterwalder and R.~Schrader, ``Axioms for Euclidean Green's functions,'' \emph{Commun.\ Math.\ Phys.} \textbf{31}, 83 (1973).
 
 \bibitem{Luscher1977}
 M.~L\"uscher, ``Construction of a Selfadjoint, Strictly Positive Transfer Matrix for Euclidean Lattice Gauge Theories,'' \emph{Commun.\ Math.\ Phys.} \textbf{54}, 283 (1977).
 
 \bibitem{HernandezJansenLuscher1999}
-P.~Hernandez, K.~Jansen és M.~L\"uscher, ``Locality properties of Neuberger's lattice Dirac operator,'' \emph{Nucl.\ Phys.\ B} \textbf{552}, 363 (1999).
+P.~Hernandez, K.~Jansen, and M.~L\"uscher, ``Locality properties of Neuberger's lattice Dirac operator,'' \emph{Nucl.\ Phys.\ B} \textbf{552}, 363 (1999).
 
 \bibitem{Luscher2001}
 M.~L\"uscher, ``Chiral gauge theories revisited,'' \emph{Subnucl.\ Ser.} \textbf{38}, 41 (2002) [arXiv:hep-th/0102028].
 
 \bibitem{FurmanShamir1995}
-V.~Furman és Y.~Shamir, ``Axial symmetries in lattice QCD with Kaplan fermions,'' \emph{Nucl.\ Phys.\ B} \textbf{439}, 54 (1995).
+V.~Furman and Y.~Shamir, ``Axial symmetries in lattice QCD with Kaplan fermions,'' \emph{Nucl.\ Phys.\ B} \textbf{439}, 54 (1995).
 
 \bibitem{HawkingLuttrell1984}
-S.~W.~Hawking és J.~C.~Luttrell, ``Higher derivatives in quantum cosmology: (I). The isotropic case,'' \emph{Nucl.\ Phys.\ B} \textbf{247}, 250 (1984).
+S.~W.~Hawking and J.~C.~Luttrell, ``Higher derivatives in quantum cosmology: (I). The isotropic case,'' \emph{Nucl.\ Phys.\ B} \textbf{247}, 250 (1984).
 
 \bibitem{DasguptaLoll2001}
-A.~Dasgupta és R.~Loll, ``A proper-time cure for the conformal sickness in quantum gravity,'' \emph{Nucl.\ Phys.\ B} \textbf{606}, 357 (2001).
+A.~Dasgupta and R.~Loll, ``A proper-time cure for the conformal sickness in quantum gravity,'' \emph{Nucl.\ Phys.\ B} \textbf{606}, 357 (2001).
 
 \bibitem{AmbjornJurkiewiczLoll2004}
-J.~Ambj\o rn, J.~Jurkiewicz és R.~Loll, ``Emergence of a 4D World from Causal Quantum Gravity,'' \emph{Phys.\ Rev.\ Lett.} \textbf{93}, 131301 (2004).
+J.~Ambj\o rn, J.~Jurkiewicz, and R.~Loll, ``Emergence of a 4D World from Causal Quantum Gravity,'' \emph{Phys.\ Rev.\ Lett.} \textbf{93}, 131301 (2004).
+
+\bibitem{BluhmKostelecky2005}
+R.~Bluhm and V.~A.~Kosteleck\'y, ``Spontaneous Lorentz violation, Nambu--Goldstone modes, and gravity,'' \emph{Phys.\ Rev.\ D} \textbf{71}, 065008 (2005).
 
 \end{thebibliography}
 
